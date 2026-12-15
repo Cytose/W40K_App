@@ -69,6 +69,7 @@ const UNITS = [
   ["Malignant Plaguecaster",5,6,3,0,4,[1],[[1, {"1": 75}], [3, {"1": 85}]],0,"Meneur",0,"",1,"6+"],
   ["Miasmic Malignifier",0,10,3,0,12,[1],{"1": 105},0,"",0,"",0,"6+"],
   ["Mortarion",10,12,2,4,16,[1],{"1": 390},0,"",0,"",6,"5+"],
+  ["Myphitic Blight-hauler",10,9,3,5,10,[1, 2],[[1, {"1": 105, "2": 190}], [3, {"1": 115, "2": 200}]],0,"",0,"",3,"6+"],
   ["Noxious Blightbringer",5,6,3,0,4,[1],{"1": 50},0,"Meneur",0,"",1,"6+"],
   ["Nurglings",5,3,7,5,4,[3, 6],{"3": 40, "6": 90},0,"",0,"",0,"8+"],
   ["Plague Drones",10,8,6,5,5,[3, 6],{"3": 100, "6": 200},0,"",0,"",2,"7+"],
@@ -217,6 +218,11 @@ const WEAPONS = [
   ["Mortarion","Rotwind","T","D6+3",2,7,2,"1","blast dev lethal psychic","24\""],
   ["Mortarion","➤ Silence - strike","C","5",2,14,3,"D6+1","dev lethal","càc"],
   ["Mortarion","➤ Silence - sweep","C","15",2,8,2,"2","lethal sust:1","càc"],
+  ["Myphitic Blight-hauler","Bile spurt","T","3",3,5,0,"1","lethal","12\""],
+  ["Myphitic Blight-hauler","➤ Missile launcher - Frag","T","D6",3,4,0,"1","blast","48\""],
+  ["Myphitic Blight-hauler","➤ Missile launcher - Krak","T","1",3,9,2,"D6","","48\""],
+  ["Myphitic Blight-hauler","Multi-melta","T","2",3,9,4,"D6","melta:2 lethal","18\""],
+  ["Myphitic Blight-hauler","Gnashing maw","C","4",3,6,1,"1","lethal","càc"],
   ["Noxious Blightbringer","➤ Plasma pistol - standard","T","1",3,7,2,"1","pistol","12\""],
   ["Noxious Blightbringer","➤ Plasma pistol - supercharge","T","1",3,8,3,"2","hazardous pistol","12\""],
   ["Noxious Blightbringer","Cursed plague bell","C","5",3,4,0,"2","anti:2 lethal","càc"],
@@ -289,6 +295,7 @@ const CAT = [
   ["Malignant Plaguecaster","Personnage"],
   ["Miasmic Malignifier","Fortification"],
   ["Mortarion","Epic Hero"],
+  ["Myphitic Blight-hauler","Véhicule"],
   ["Noxious Blightbringer","Personnage"],
   ["Nurglings","Bête"],
   ["Plague Drones","Monté"],
@@ -985,6 +992,12 @@ const APTITUDES = {
    "Nurgle's Gift (Aura)",
    "If your Army Faction is DEATH GUARD, while an enemy unit is within Contagion Range of one or more Death Guard units from your army, it is Afflicted.\n\nCONTAGION RANGE\n1st Battle Round: Contagion Range = 3\"\n2nd Battle Round: Contagion Range = 6\"\n3rd Battle Round Onwards: Contagion Range = 9\"\n\nContagion Range cannot be greater than 12\" after modifiers.\n\nAFFLICTED\n\nDuring the Declare Battle Formations step, select one of the Plagues below. Until the end of the battle, while an enemy unit is Afflicted, subtract 1 from the Toughness characteristic of models in that unit, and that unit has the effect of your chosen Plague.\n\nSkullsquirm Blight\n- Each time a model in this unit makes a ranged attack, enemy units have the benefit of cover against that attack.\n- Each time a model in this unit makes a melee attack, subtract 1 from the Hit roll.\n\nRattlejoint Ague\nWorsen the Save characteristic of models in this unit by 1.\n\nScabrous Soulrot\nWorsen the Move, Leadership and Objective Control characteristics of models in this unit by 1 (this rule can only worsen a model's Objective Control characteristic to a minimum of 1)."
   ]
+ ],
+ "Myphitic Blight-hauler": [
+  [
+   "Tank Hunters",
+   "In your Shooting phase, each time a model in this unit makes an attack that targets a MONSTER or VEHICLE unit, add 1 to the Hit roll and add 1 to the Wound roll."
+  ]
  ]
 };
 
@@ -1109,6 +1122,7 @@ const KW = {
   "Foetid Bloat-drone",
   "Foetid Bloat-drone with heavy blight launcher",
   "Helbrute",
+  "Myphitic Blight-hauler",
   "Plagueburst Crawler"
  ],
  "monster": [
@@ -1219,7 +1233,8 @@ const SOCLES = {
  "Beasts of Nurgle": "60",
  "Nurglings": "40",
  "Foetid Bloat-drone with heavy blight launcher": "60",
- "Defiler": "160"
+ "Defiler": "160",
+ "Myphitic Blight-hauler": "80"
 };
 
 /* ABIMEES : au-dessous de ce nombre de PV, le profil est dégradé.

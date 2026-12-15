@@ -68,6 +68,7 @@ const UNITS = [
   ["Chaplain with Jump Pack",12,5,3,4,4,[1],{"1": 75},0,"Meneur",0,"",1,"5+"],
   ["Company Heroes",6,5,3,0,4,[4],[[1, {"4": 135}], [2, {"4": 155}]],0,"",0,"",2,"6+"],
   ["Cyberwolf",10,4,6,6,2,[1],{"1": 20},0,"",1,"",0,"7+"],
+  ["Damned Legionnaires",6,4,3,4,2,[10],[[1, {"10": 165}], [2, {"10": 180}]],0,"",0,"",1,"6+"],
   ["Desolation Squad",6,5,3,0,2,[5],[[1, {"5": 140}], [3, {"5": 150}]],0,"",0,"",1,"6+"],
   ["Dreadnought",6,9,2,0,8,[1],{"1": 135},0,"",1,"",3,"6+"],
   ["Drop Pod",0,7,3,0,8,[1],[[1, {"1": 60}], [4, {"1": 70}]],0,"",0,"",0,"6+"],
@@ -308,6 +309,19 @@ const WEAPONS = [
   ["Company Heroes","Combat Knife","C","5",3,5,1,"1","","càc"],
   ["Company Heroes","Master-crafted Power Weapon","C","6",2,6,2,"2","precision","càc"],
   ["Cyberwolf","Teeth and claws","C","4",4,4,0,"1","","càc"],
+  ["Damned Legionnaires","Bolt pistol","T","1",3,4,0,"1","ignorescover pistol","12\""],
+  ["Damned Legionnaires","Boltgun","T","2",3,4,0,"1","ignorescover","24\""],
+  ["Damned Legionnaires","Flamer","T","D6",0,4,0,"1","ignorescover torrent","12\""],
+  ["Damned Legionnaires","Heavy flamer","T","D6",0,5,1,"1","ignorescover torrent","12\""],
+  ["Damned Legionnaires","Meltagun","T","1",3,9,4,"D6","melta:2","12\""],
+  ["Damned Legionnaires","Multi-melta","T","2",4,9,4,"D6","heavy melta:2","18\""],
+  ["Damned Legionnaires","➤ Plasma gun - Standard","T","1",3,7,2,"1","rf:1","24\""],
+  ["Damned Legionnaires","➤ Plasma gun - Supercharge","T","1",3,8,3,"2","hazardous rf:1","24\""],
+  ["Damned Legionnaires","➤ Plasma pistol - Standard","T","1",3,7,2,"1","pistol","12\""],
+  ["Damned Legionnaires","➤ Plasma pistol - Supercharge","T","1",3,8,3,"2","hazardous pistol","12\""],
+  ["Damned Legionnaires","Astartes chainsword","C","5",3,4,1,"1","","càc"],
+  ["Damned Legionnaires","Close combat weapon","C","3",3,4,0,"1","","càc"],
+  ["Damned Legionnaires","Power weapon","C","3",3,5,2,"1","","càc"],
   ["Desolation Squad","Bolt pistol","T","1",3,5,1,"1","","12\""],
   ["Desolation Squad","Castellan Launcher","T","2",3,5,1,"1","heavy","24\""],
   ["Desolation Squad","Superfrag Rocket Launcher","T","4",3,5,1,"1","blast heavy","48\""],
@@ -911,6 +925,7 @@ const CAT = [
   ["Chaplain with Jump Pack","Personnage"],
   ["Company Heroes","Personnage"],
   ["Cyberwolf","Personnage"],
+  ["Damned Legionnaires","Infanterie"],
   ["Desolation Squad","Infanterie"],
   ["Dreadnought","Véhicule"],
   ["Drop Pod","Véhicule"],
@@ -2532,6 +2547,12 @@ const APTITUDES = {
    "Aggressive Reconnaissance",
    "In your Shooting phase, this unit's ranged attacks that target an enemy unit that is not within 6\" of any other enemy units have +1 to wound rolls."
   ]
+ ],
+ "Damned Legionnaires": [
+  [
+   "Grim Spectres",
+   "In your Shooting phase, after this unit has shot, select one enemy unit hit by one or more of those attacks. That enemy unit must take a Battle-shock test, subtracting 1 from the result when doing so."
+  ]
  ]
 };
 
@@ -2766,6 +2787,7 @@ const KW = {
   "Centurion Devastator Squad",
   "Chaplain",
   "Company Heroes",
+  "Damned Legionnaires",
   "Desolation Squad",
   "Eliminator Squad",
   "Eradicator Squad with Heavy Bolters",
@@ -2977,6 +2999,7 @@ const KW = {
  "deathwing": [],
  "ravenwing": [],
  "grenades": [
+  "Damned Legionnaires",
   "Land Raider Crusader",
   "Land Raider Redeemer"
  ],
@@ -3121,7 +3144,8 @@ const SOCLES = {
  "Company Heroes": "40",
  "Eradicator Squad with Heavy Bolters": "40",
  "Land Speeder": "105x70",
- "Invader ATVs": "coque"
+ "Invader ATVs": "coque",
+ "Damned Legionnaires": "25"
 };
 
 /* ABIMEES : au-dessous de ce nombre de PV, le profil est dégradé.

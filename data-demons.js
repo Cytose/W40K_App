@@ -93,6 +93,7 @@ const UNITS = [
   ["Skullmaster",10,7,3,4,6,[1],{"1": 85},0,"Meneur",0,"",2,"7+"],
   ["Skulltaker",8,4,4,4,5,[1],{"1": 85},0,"Meneur",0,"",1,"7+"],
   ["Sloppity Bilepiper",5,5,7,5,5,[1],{"1": 55},0,"Meneur",0,"",1,"7+"],
+  ["Soul Grinder",8,11,3,4,14,[1],[[1, {"1": 180}], [3, {"1": 195}]],0,"",0,"",5,"7+"],
   ["Spined Chaos Beast",10,10,4,5,12,[1],{"1": 145},0,"",1,"",4,"7+"],
   ["Spoilpox Scrivener",5,5,7,5,5,[1],{"1": 60},0,"Meneur",0,"",1,"6+"],
   ["Syll'esske",9,6,6,4,9,[1],{"1": 120},0,"Meneur",0,"",2,"6+"],
@@ -243,6 +244,14 @@ const WEAPONS = [
   ["Skullmaster","Juggernaut's bladed horn","C","4",4,6,1,"1","extra lance","càc"],
   ["Skulltaker","The Slayer Sword","C","6",2,6,2,"3","dev precision","càc"],
   ["Sloppity Bilepiper","Marotter","C","4",3,5,0,"1","lethal","càc"],
+  ["Soul Grinder","Harvester cannon","T","3",3,10,1,"3","","36\""],
+  ["Soul Grinder","Torrent of burning blood","T","2D6",0,5,1,"1","ignorescover torrent","12\""],
+  ["Soul Grinder","Phlegm bombardment","T","D6+1",3,7,1,"2","blast indirect lethal","36\""],
+  ["Soul Grinder","Scream of despair","T","6",3,9,2,"2","dev sust:1","24\""],
+  ["Soul Grinder","Warp gaze","T","D3",3,12,2,"D6+2","blast","48\""],
+  ["Soul Grinder","Iron claw","C","5",3,16,3,"D6+2","","càc"],
+  ["Soul Grinder","Warpclaw","C","6",3,8,1,"2","extra","càc"],
+  ["Soul Grinder","Warpsword","C","3",3,8,2,"D6","extra","càc"],
   ["Spined Chaos Beast","Jagged claws and tusked maw","C","6",3,12,2,"3","","càc"],
   ["Spoilpox Scrivener","Disgusting Sneezes","T","D6",0,3,0,"1","pistol torrent","6\""],
   ["Spoilpox Scrivener","Plaguesword and distended maw","C","6",3,5,1,"1","lethal","càc"],
@@ -322,6 +331,7 @@ const CAT = [
   ["Skullmaster","Personnage"],
   ["Skulltaker","Epic Hero"],
   ["Sloppity Bilepiper","Personnage"],
+  ["Soul Grinder","Véhicule"],
   ["Spined Chaos Beast","Monstre"],
   ["Spoilpox Scrivener","Personnage"],
   ["Syll'esske","Epic Hero"],
@@ -1979,6 +1989,12 @@ const APTITUDES = {
    "Warp Rifts",
    "Each time a LEGIONES DAEMONICA unit from your army is set up on the battlefield using the Deep Strike ability, if it is set up wholly within your army’s Shadow of Chaos, and/or if it is set up wholly within 6\" of one or more friendly BLOODTHIRSTER, GREAT UNCLEAN ONE, KAIROS FATEWEAVER, KEEPER OF SECRETS, LORD OF CHANGE, ROTIGUS, SHALAXI HELBANE or SKARBRAND units with which it shares the KHORNE, TZEENTCH, NURGLE or SLAANESH keyword, it can be set up anywhere that is more than 6\" horizontally away from all enemy models, instead of more than 8\"."
   ]
+ ],
+ "Soul Grinder": [
+  [
+   "Scuttling Walker",
+   "Each time this model makes a Normal or Advance move, it can move over friendly Monster and Vehicle models and terrain features that are 4\" or less in height as if they were not there."
+  ]
  ]
 };
 
@@ -2098,7 +2114,9 @@ const STRATS = [
 /* KW : les mots-clés dont les règles de détachement se servent,
    déduits des catégories du catalogue */
 const KW = {
- "vehicle": [],
+ "vehicle": [
+  "Soul Grinder"
+ ],
  "monster": [
   "Bloodthirster",
   "Daemon Prince of Chaos",
@@ -2252,7 +2270,8 @@ const SOCLES = {
  "Daemonettes": "25",
  "Fiends": "75x42",
  "Seekers": "60x35.5",
- "Hellflayers": "120x92"
+ "Hellflayers": "120x92",
+ "Soul Grinder": "160"
 };
 
 /* ABIMEES : au-dessous de ce nombre de PV, le profil est dégradé.

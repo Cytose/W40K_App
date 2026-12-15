@@ -113,6 +113,7 @@ const UNITS = [
   ["Vampire Raider",0,12,3,4,30,[1],{"1": 430},0,"",1,"",0,"6+"],
   ["Vibro Cannon Platform",7,6,4,0,5,[1],{"1": 60},0,"",0,"",1,"7+"],
   ["Voidweaver",14,6,4,4,6,[1],{"1": 105},0,"",0,"",2,"6+"],
+  ["Vypers",14,6,3,0,6,[1, 2],{"1": 75, "2": 140},0,"",0,"",2,"7+"],
   ["War Walkers",10,7,3,5,6,[1, 2],{"1": 80, "2": 160},0,"",0,"",2,"7+"],
   ["Warlock",7,3,6,4,2,[1],{"1": 40},0,"Appui",0,"",1,"6+"],
   ["Warlock Conclave",7,3,6,4,2,[2, 4],{"2": 55, "4": 110},0,"Appui",0,"",1,"6+"],
@@ -497,6 +498,13 @@ const WEAPONS = [
   ["Voidweaver","➤ Prismatic Cannon - dispersed pulse","T","2D6",3,4,0,"1","blast","24\""],
   ["Voidweaver","➤ Prismatic Cannon - focused lances","T","2",3,12,3,"4","","24\""],
   ["Voidweaver","Close Combat Weapon","C","4",3,3,0,"1","","càc"],
+  ["Vypers","Bright lance","T","1",3,12,3,"D6+2","","36\""],
+  ["Vypers","➤ Missile launcher - Starshot","T","1",3,10,2,"D6","","48\""],
+  ["Vypers","➤ Missile launcher - Sunburst","T","D6",3,4,1,"1","blast","48\""],
+  ["Vypers","Scatter laser","T","6",3,5,0,"1","sust:2","36\""],
+  ["Vypers","Shuriken cannon","T","3",3,6,1,"2","lethal","24\""],
+  ["Vypers","Starcannon","T","2",2,8,3,"2","","36\""],
+  ["Vypers","Wraithbone hull","C","3",4,6,0,"1","","càc"],
   ["War Walkers","Bright Lance","T","1",3,12,3,"D6+2","","36\""],
   ["War Walkers","Scatter Laser","T","6",3,5,0,"1","sust:1","36\""],
   ["War Walkers","Shuriken Cannon","T","3",3,6,1,"2","lethal","24\""],
@@ -702,6 +710,7 @@ const CAT = [
   ["Vampire Raider","Véhicule"],
   ["Vibro Cannon Platform","Infanterie"],
   ["Voidweaver","Véhicule"],
+  ["Vypers","Véhicule"],
   ["War Walkers","Véhicule"],
   ["Warlock","Personnage"],
   ["Warlock Conclave","Infanterie"],
@@ -2475,6 +2484,12 @@ const APTITUDES = {
    "Battle Focus",
    "If your Army Faction is Asuryani, at the start of the battle round, you receive a number of Battle Focus tokens based on the battle size, as shown below:\n\n■ Incursion - 2\n■ Strike Force - 4\n■ Onslaught - 6\n\nEach time one of the triggers shown in the Agile Manoeuvres section of your codex occurs, you can spend one Battle focus token to enable the relevant eligible unit to perform that Agile Manoeuvre. A unit is eligible to perform an Agile Manoeuvre if it has this ability and has not already performed an Agile Manoeuvre in the same phase. Unless otherwise stated, you cannot trigger the same Agile Manoeuvre more than once per phase. At the end of the battle round, all unspent Battle Focus tokens are lost."
   ]
+ ],
+ "Vypers": [
+  [
+   "Harassment Fire",
+   "In your Shooting phase, after this unit has shot, select one enemy unit hit by one or more of those attacks. Until the start of your next turn, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll."
+  ]
  ]
 };
 
@@ -2669,6 +2684,7 @@ const KW = {
   "Vampire Hunter",
   "Vampire Raider",
   "Voidweaver",
+  "Vypers",
   "War Walkers",
   "Warp Hunter",
   "Wasp Assault Walker",
@@ -2903,7 +2919,8 @@ const SOCLES = {
  "Prince Yriel": "40",
  "Kharseth": "32",
  "Starfangs": "105x70",
- "Corsair Skyreavers": "28.5"
+ "Corsair Skyreavers": "28.5",
+ "Vypers": "105 x 70"
 };
 
 /* ABIMEES : au-dessous de ce nombre de PV, le profil est dégradé.

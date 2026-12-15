@@ -40,6 +40,8 @@
 /* UNITS : [nom, M, E, Svg, Invu, PV, tailles[], points, fnp, rôle,
    legends, notes, CO, Cd] */
 const UNITS = [
+  ["Adrax Agatone",6,5,2,4,5,[1],{"1": 90},0,"Meneur",0,"",1,"6+"],
+  ["Aethon Shaan",14,5,3,4,5,[1],{"1": 105},0,"",0,"",1,"6+"],
   ["Aggressor Squad",5,6,3,0,3,[3, 6],{"3": 95, "6": 190},0,"",0,"",1,"6+"],
   ["Ancient",6,5,3,0,4,[1],{"1": 40},0,"Appui",0,"",2,"6+"],
   ["Ancient in Terminator Armour",5,6,2,4,5,[1],{"1": 95},0,"Appui",0,"",2,"6+"],
@@ -52,19 +54,25 @@ const UNITS = [
   ["Bladeguard Ancient",6,5,3,4,4,[1],{"1": 70},0,"Appui",0,"",3,"6+"],
   ["Bladeguard Veteran Squad",6,5,3,4,3,[3, 6],[[1, {"3": 95, "6": 190}], [3, {"3": 115, "6": 210}]],0,"",0,"",1,"6+"],
   ["Brutalis Dreadnought",10,10,2,0,12,[1],[[1, {"1": 160}], [3, {"1": 180}]],0,"",0,"",4,"6+"],
+  ["Caanok Var",5,6,2,4,6,[1],{"1": 110},5,"Meneur",0,"",1,"6+"],
   ["Captain",6,5,3,4,5,[1],{"1": 90},0,"Meneur",0,"",1,"6+"],
   ["Captain in Gravis Armour",5,6,3,4,6,[1],{"1": 90},0,"Meneur",0,"",1,"6+"],
   ["Captain in Phobos Armour",8,4,3,4,5,[1],{"1": 75},0,"Meneur",0,"",1,"6+"],
   ["Captain in Terminator Armour",5,6,2,4,6,[1],{"1": 90},0,"Meneur",0,"",1,"6+"],
   ["Captain on Bike",12,5,3,4,6,[1],{"1": 110},0,"Meneur",0,"",2,"6+"],
+  ["Captain Titus",6,5,3,4,6,[1],{"1": 115},5,"Meneur",0,"",1,"6+"],
   ["Captain with Jump Pack",12,5,3,4,5,[1],{"1": 90},0,"Meneur",0,"",1,"6+"],
+  ["Cato Sicarius",6,5,2,4,5,[1],{"1": 115},0,"Meneur",0,"",1,"6+"],
   ["Centurion Assault Squad",4,7,2,0,4,[3, 6],{"3": 150, "6": 300},0,"",1,"",2,"6+"],
   ["Centurion Devastator Squad",4,7,2,0,4,[3, 6],{"3": 175, "6": 350},0,"",1,"",2,"6+"],
   ["Chaplain",6,5,3,4,4,[1],{"1": 60},0,"Meneur",0,"",1,"5+"],
   ["Chaplain in Terminator Armour",5,6,2,4,5,[1],{"1": 75},0,"Meneur",0,"",1,"5+"],
   ["Chaplain on Bike",12,6,3,4,5,[1],[[1, {"1": 85}], [3, {"1": 95}]],0,"Meneur",0,"",2,"5+"],
   ["Chaplain with Jump Pack",12,5,3,4,4,[1],{"1": 75},0,"Meneur",0,"",1,"5+"],
+  ["Chief Librarian Tigurius",6,5,3,4,5,[1],{"1": 115},0,"Meneur",0,"",1,"6+"],
   ["Company Heroes",6,5,3,0,4,[4],[[1, {"4": 135}], [2, {"4": 155}]],0,"",0,"",2,"6+"],
+  ["Damned Legionnaires",6,4,3,4,2,[10],[[1, {"10": 165}], [2, {"10": 180}]],0,"",0,"",1,"6+"],
+  ["Darnath Lysander",5,6,2,4,7,[1],{"1": 160},0,"Meneur",0,"",1,"6+"],
   ["Desolation Squad",6,5,3,0,2,[5],[[1, {"5": 140}], [3, {"5": 150}]],0,"",0,"",1,"6+"],
   ["Dreadnought",6,9,2,0,8,[1],{"1": 135},0,"",1,"",3,"6+"],
   ["Drop Pod",0,7,3,0,8,[1],[[1, {"1": 60}], [4, {"1": 70}]],0,"",0,"",0,"6+"],
@@ -86,7 +94,11 @@ const UNITS = [
   ["Intercessor Squad",6,5,3,0,2,[5, 10],{"5": 80, "10": 150},0,"",0,"",2,"6+"],
   ["Invader ATVs",10,6,3,0,8,[1, 2],[[1, {"1": 65, "2": 130}], [3, {"1": 75, "2": 140}]],0,"",0,"",2,"6+"],
   ["Invictor Tactical Warsuit",10,9,3,0,12,[1],[[1, {"1": 145}], [3, {"1": 160}]],0,"",0,"",4,"6+"],
+  ["Iron Father Feirros",5,6,2,0,6,[1],{"1": 105},5,"Meneur",0,"",1,"6+"],
   ["Judiciar",6,5,3,4,4,[1],{"1": 50},0,"Appui",0,"",1,"6+"],
+  ["Kaius Konorius",6,5,2,4,5,[1],{"1": 100},0,"Meneur",0,"",1,"6+"],
+  ["Kayvaan Shrike",12,4,3,4,5,[1],{"1": 95},0,"Meneur",0,"",1,"6+"],
+  ["Kor’sarro Khan",6,5,3,4,5,[1],{"1": 80},0,"Meneur",0,"",1,"6+"],
   ["Land Raider",10,12,2,0,16,[1],[[1, {"1": 245}], [2, {"1": 265}]],0,"",0,"",5,"6+"],
   ["Land Raider Crusader",12,12,2,0,16,[1],[[1, {"1": 220}], [2, {"1": 240}]],0,"",0,"",5,"6+"],
   ["Land Raider Excelsior",10,12,2,5,16,[1],{"1": 250},0,"",1,"",5,"6+"],
@@ -98,6 +110,7 @@ const UNITS = [
   ["Lieutenant",6,5,3,0,4,[1],{"1": 50},0,"Appui",0,"",1,"6+"],
   ["Lieutenant in Phobos Armour",8,4,3,0,4,[1],{"1": 40},0,"Appui",0,"",1,"6+"],
   ["Lieutenant with Combi-weapon",8,4,3,0,4,[1],{"1": 85},0,"",0,"",1,"6+"],
+  ["Marneus Calgar",6,6,2,4,6,[1],{"1": 200},0,"Meneur",0,"",1,"6+"],
   ["Outrider Squad",12,6,3,0,4,[3, 6],{"3": 90, "6": 180},0,"",0,"",2,"6+"],
   ["Predator Annihilator",10,10,3,0,11,[1],[[1, {"1": 135}], [3, {"1": 145}]],0,"",1,"",3,"6+"],
   ["Predator Destructor",10,10,3,0,11,[1],[[1, {"1": 140}], [3, {"1": 150}]],0,"",1,"",3,"6+"],
@@ -109,6 +122,7 @@ const UNITS = [
   ["Repulsor Executioner",10,12,3,0,16,[1],[[1, {"1": 270}], [3, {"1": 290}]],0,"",0,"",5,"6+"],
   ["Rhino",12,9,3,0,10,[1],[[1, {"1": 75}], [4, {"1": 85}]],0,"",0,"",2,"6+"],
   ["Rhino Primaris",12,9,3,0,10,[1],{"1": 95},0,"",1,"",3,"6+"],
+  ["Roboute Guilliman",8,10,2,4,16,[1],{"1": 430},5,"",0,"",4,"5+"],
   ["Scout Bike Squad",12,5,4,0,3,[3, 6],{"3": 75, "6": 150},0,"",1,"",2,"6+"],
   ["Scout Squad",6,4,4,0,2,[5, 10],{"5": 65, "10": 120},0,"",0,"",1,"6+"],
   ["Sternguard Veteran Squad",6,5,3,0,2,[5, 10],[[1, {"5": 105, "10": 210}], [3, {"5": 120, "10": 225}]],0,"",0,"",1,"6+"],
@@ -118,19 +132,28 @@ const UNITS = [
   ["Stormhawk Interceptor",0,9,3,0,10,[1],{"1": 155},0,"",1,"",0,"6+"],
   ["Stormraven Gunship",14,10,3,0,14,[1],[[1, {"1": 280}], [2, {"1": 300}]],0,"",1,"",0,"6+"],
   ["Stormtalon Gunship",0,8,3,0,10,[1],{"1": 165},0,"",1,"",0,"6+"],
+  ["Suboden Khan",12,6,3,4,8,[1],{"1": 105},0,"Meneur",0,"",2,"6+"],
   ["Techmarine",6,5,2,0,4,[1],{"1": 55},0,"Meneur",0,"",1,"6+"],
   ["Terminator Assault Squad",5,6,2,4,4,[5, 10],[[1, {"5": 170, "10": 360}], [3, {"5": 210, "10": 400}]],0,"",0,"",1,"6+"],
   ["Terminator Squad",5,6,2,4,3,[5, 10],[[1, {"5": 190, "10": 400}], [3, {"5": 230, "10": 440}]],0,"",0,"",1,"6+"],
   ["Thunderhawk Gunship",14,12,2,0,30,[1],[[1, {"1": 850}], [2, {"1": 950}]],0,"",0,"",0,"6+"],
+  ["Tor Garadon",5,6,3,4,6,[1],{"1": 90},0,"Meneur",0,"",1,"6+"],
   ["Vanguard Veteran Squad",6,5,3,0,2,[5, 10],{"5": 120, "10": 240},0,"",1,"",1,"6+"],
   ["Vanguard Veteran Squad with Jump Packs",12,5,3,0,2,[5, 10],[[1, {"5": 100, "10": 210}], [3, {"5": 120, "10": 230}]],0,"",0,"",1,"6+"],
   ["Venerable Dreadnought",6,9,2,0,8,[1],{"1": 165},0,"",1,"",3,"6+"],
+  ["Victrix Honour Guard",6,5,2,0,3,[3, 6],[[1, {"3": 120, "6": 250}], [3, {"3": 150, "6": 280}]],0,"",0,"",2,"6+"],
   ["Vindicator",9,11,2,0,11,[1],[[1, {"1": 185}], [3, {"1": 200}]],0,"",1,"",3,"6+"],
+  ["Vulkan He’Stan",6,5,2,4,5,[1],{"1": 105},6,"Meneur",0,"",1,"6+"],
+  ["Wardens of Ultramar",6,3,4,5,3,[6],{"6": 135},0,"Meneur",0,"",1,"6+"],
   ["Whirlwind",10,10,3,0,11,[1],[[1, {"1": 175}], [2, {"1": 195}]],0,"",1,"",3,"6+"]
 ];
 
 /* WEAPONS : [unité, arme, "T"|"C", A, CT/CC, F, PA, D, drapeaux, portée] */
 const WEAPONS = [
+  ["Adrax Agatone","Drakkis","T","D6+3",0,5,1,"1","torrent","12\""],
+  ["Adrax Agatone","Malleus Noctum","C","5",2,10,2,"3","dev","càc"],
+  ["Aethon Shaan","Heavy Bolt Pistol","T","1",2,5,1,"1","","18\""],
+  ["Aethon Shaan","Claws of Severax","C","7",2,5,2,"2","twin sust:2","càc"],
   ["Aggressor Squad","Auto Boltstorm Gauntlets","T","3",3,5,1,"1","twin","18\""],
   ["Aggressor Squad","Fragstorm grenade launcher","T","3",3,4,1,"1","blast","18\""],
   ["Aggressor Squad","➤ Flamestorm Gauntlets","T","3",0,4,1,"1","blast:2 torrent twin","12\""],
@@ -190,6 +213,8 @@ const WEAPONS = [
   ["Brutalis Dreadnought","Twin multi-melta","T","2",3,10,3,"D3+2","melta:3 twin","18\""],
   ["Brutalis Dreadnought","Brutalis Fists","C","6",3,12,3,"D3+3","twin","càc"],
   ["Brutalis Dreadnought","Brutalis Talons","C","8",3,10,2,"2","sust:1 twin","càc"],
+  ["Caanok Var","Storm Bolter","T","2",2,5,1,"1","rf:2","24\""],
+  ["Caanok Var","Axiom","C","5",2,8,3,"2","","càc"],
   ["Captain","Heavy Bolt Pistol","T","1",2,5,1,"1","","18\""],
   ["Captain","Master-crafted bolter","T","2",2,5,1,"2","assault rf:1","24\""],
   ["Captain","Neo-volkite Pistol","T","1",2,5,0,"2","dev pistol","12\""],
@@ -228,6 +253,9 @@ const WEAPONS = [
   ["Captain on Bike","Relic Weapon","C","6",2,5,2,"2","","càc"],
   ["Captain on Bike","Thunder Hammer","C","5",3,8,2,"3","dev","càc"],
   ["Captain on Bike","Twin lightning claws","C","6",2,5,2,"1","twin","càc"],
+  ["Captain Titus","Bolt Pistol","T","1",2,5,1,"1","","12\""],
+  ["Captain Titus","Master-crafted Bolter","T","2",2,5,1,"2","assault rf:1 heavy","24\""],
+  ["Captain Titus","Master-crafted Chainsword","C","8",2,5,1,"2","","càc"],
   ["Captain with Jump Pack","Hand flamer","T","3",0,4,0,"1","torrent","9\""],
   ["Captain with Jump Pack","Heavy Bolt Pistol","T","1",3,5,1,"1","","18\""],
   ["Captain with Jump Pack","➤ Plasma pistol - standard","T","1",2,7,2,"1","","12\""],
@@ -236,6 +264,10 @@ const WEAPONS = [
   ["Captain with Jump Pack","Power fist","C","5",2,8,2,"2","","càc"],
   ["Captain with Jump Pack","Relic Weapon","C","6",2,6,2,"2","","càc"],
   ["Captain with Jump Pack","Thunder Hammer","C","5",3,8,2,"3","dev","càc"],
+  ["Cato Sicarius","Artisan Plasma Pistol","T","1",2,8,3,"2","","12\""],
+  ["Cato Sicarius","➤ Talassarian Tempest Blade - Strike","C","4",2,6,3,"3","dev","càc"],
+  ["Cato Sicarius","➤ Talassarian Tempest Blade - Coup de Grace","C","6",2,5,2,"2","precision","càc"],
+  ["Cato Sicarius","➤ Talassarian Tempest Blade - Sweep","C","9",2,5,2,"1","sust:1","càc"],
   ["Centurion Assault Squad","Centurion Bolters","T","3",3,5,1,"1","rf:3 twin","24\""],
   ["Centurion Assault Squad","Twin flamer","T","3",0,4,0,"1","blast torrent twin","12\""],
   ["Centurion Assault Squad","Twin meltagun","T","1",3,9,3,"D3+2","melta:2 twin","12\""],
@@ -255,11 +287,28 @@ const WEAPONS = [
   ["Chaplain on Bike","Crozius arcanum","C","5",2,6,1,"2","","càc"],
   ["Chaplain with Jump Pack","Absolvor bolt pistol","T","1",3,5,2,"2","","18\""],
   ["Chaplain with Jump Pack","Crozius arcanum","C","5",2,6,1,"2","","càc"],
+  ["Chief Librarian Tigurius","Bolt Pistol","T","1",2,5,1,"1","","12\""],
+  ["Chief Librarian Tigurius","Storm of the Emperor’s Wrath","T","D3+6",2,6,2,"2","psychic blast","18\""],
+  ["Chief Librarian Tigurius","Rod of Tigurius","C","5",2,7,2,"2","psychic","càc"],
   ["Company Heroes","Master-crafted Bolt Pistol","T","1",3,5,1,"2","","12\""],
   ["Company Heroes","Master-crafted Bolt Rifle","T","2",3,5,1,"2","assault rf:1","24\""],
   ["Company Heroes","Master-crafted Heavy Bolter","T","4",3,6,1,"2","assault heavy rf:2 sust:1","36\""],
   ["Company Heroes","Combat Knife","C","5",3,5,1,"1","","càc"],
   ["Company Heroes","Master-crafted Power Weapon","C","6",2,6,2,"2","precision","càc"],
+  ["Damned Legionnaires","Bolt pistol","T","1",3,4,0,"1","ignorescover pistol","12\""],
+  ["Damned Legionnaires","Boltgun","T","2",3,4,0,"1","ignorescover","24\""],
+  ["Damned Legionnaires","Flamer","T","D6",0,4,0,"1","ignorescover torrent","12\""],
+  ["Damned Legionnaires","Heavy flamer","T","D6",0,5,1,"1","ignorescover torrent","12\""],
+  ["Damned Legionnaires","Meltagun","T","1",3,9,4,"D6","melta:2","12\""],
+  ["Damned Legionnaires","Multi-melta","T","2",4,9,4,"D6","heavy melta:2","18\""],
+  ["Damned Legionnaires","➤ Plasma gun - Standard","T","1",3,7,2,"1","rf:1","24\""],
+  ["Damned Legionnaires","➤ Plasma gun - Supercharge","T","1",3,8,3,"2","hazardous rf:1","24\""],
+  ["Damned Legionnaires","➤ Plasma pistol - Standard","T","1",3,7,2,"1","pistol","12\""],
+  ["Damned Legionnaires","➤ Plasma pistol - Supercharge","T","1",3,8,3,"2","hazardous pistol","12\""],
+  ["Damned Legionnaires","Astartes chainsword","C","5",3,4,1,"1","","càc"],
+  ["Damned Legionnaires","Close combat weapon","C","3",3,4,0,"1","","càc"],
+  ["Damned Legionnaires","Power weapon","C","3",3,5,2,"1","","càc"],
+  ["Darnath Lysander","Fist of Dorn","C","5",2,10,3,"3","dev","càc"],
   ["Desolation Squad","Bolt pistol","T","1",3,5,1,"1","","12\""],
   ["Desolation Squad","Castellan Launcher","T","2",3,5,1,"1","heavy","24\""],
   ["Desolation Squad","Superfrag Rocket Launcher","T","4",3,5,1,"1","blast heavy","48\""],
@@ -363,8 +412,20 @@ const WEAPONS = [
   ["Invictor Tactical Warsuit","Ironhail Heavy Stubbers","T","6",3,4,1,"1","rf:6","36\""],
   ["Invictor Tactical Warsuit","Twin Ironhail Autocannon","T","4",3,9,1,"3","twin","48\""],
   ["Invictor Tactical Warsuit","Invictor Fist","C","5",3,12,2,"3","","càc"],
+  ["Iron Father Feirros","Bolt Pistol","T","1",2,5,1,"1","","12\""],
+  ["Iron Father Feirros","Gorgon’s Wrath","T","3",2,6,1,"2","rf:2 sust:2","36\""],
+  ["Iron Father Feirros","Harrowhand","C","6",3,7,2,"2","","càc"],
+  ["Iron Father Feirros","Medusan Manipuli","C","2",3,10,2,"3","extra","càc"],
   ["Judiciar","Absolvor bolt pistol","T","1",3,5,2,"2","","18\""],
   ["Judiciar","Executioner Relic Blade","C","5",2,7,2,"2","dev precision","càc"],
+  ["Kaius Konorius","Heavy Bolt Pistol","T","1",2,5,1,"1","","18\""],
+  ["Kaius Konorius","➤ Severance and Rebuke - Strike","C","5",2,10,3,"3","precision","càc"],
+  ["Kaius Konorius","➤ Severance and Rebuke - Sweep","C","6",2,6,3,"2","","càc"],
+  ["Kayvaan Shrike","Blackout","T","1",2,5,1,"2","precision","18\""],
+  ["Kayvaan Shrike","Raven’s Talons","C","7",2,5,2,"2","precision twin","càc"],
+  ["Kor’sarro Khan","Anzuq","T","2",3,4,1,"2","anti:4:inf","18\""],
+  ["Kor’sarro Khan","Bolt Pistol","T","1",2,5,1,"1","","12\""],
+  ["Kor’sarro Khan","Moonfang","C","6",2,6,3,"2","anti:5:perso precision dev","càc"],
   ["Land Raider","Godhammer Lascannon","T","2",3,12,3,"D3+3","","48\""],
   ["Land Raider","Hunter-killer missile","T","1",2,14,3,"D3+3","oneshot","48\""],
   ["Land Raider","Multi-melta","T","2",3,10,3,"D3+2","melta:3","18\""],
@@ -425,6 +486,9 @@ const WEAPONS = [
   ["Lieutenant with Combi-weapon","➤ Combi-weapon - Bolter","T","2",2,5,1,"2","assault rf:1","24\""],
   ["Lieutenant with Combi-weapon","➤ Combi-weapon - Flamer","T","3",0,5,1,"1","assault blast torrent","12\""],
   ["Lieutenant with Combi-weapon","Paired Combat Blades","C","6",2,5,1,"1","sust:1","càc"],
+  ["Marneus Calgar","Gauntlets of Ultramar","T","4",2,5,2,"2","twin","18\""],
+  ["Marneus Calgar","Gauntlets of Ultramar","C","6",2,10,3,"3","twin","càc"],
+  ["Marneus Calgar","➤ Gauntlets of Ultramar - Overhead Smash","C","1",2,14,3,"D3+3","extra twin","càc"],
   ["Outrider Squad","Heavy Bolt Pistol","T","1",3,5,1,"1","","18\""],
   ["Outrider Squad","Twin bolt rifle","T","2",2,5,1,"1","assault rf:2 twin","24\""],
   ["Outrider Squad","➤ Plasma pistol (Standard)","T","1",3,7,2,"1","","12\""],
@@ -489,6 +553,9 @@ const WEAPONS = [
   ["Rhino Primaris","➤ Twin Plasma Gun (Standard)","T","1",3,7,2,"1","rf:1 twin","24\""],
   ["Rhino Primaris","➤ Twin Plasma Gun (Supercharge)","T","1",3,8,3,"2","hazardous rf:1 twin","24\""],
   ["Rhino Primaris","Armoured Tracks","C","3",4,6,0,"1","","càc"],
+  ["Roboute Guilliman","Hand of Dominion","T","4",2,6,2,"2","rf:2 sust:1","36\""],
+  ["Roboute Guilliman","Emperor’s Sword","C","10",2,10,3,"2","dev","càc"],
+  ["Roboute Guilliman","Hand of Dominion","C","7",2,14,4,"4","lethal","càc"],
   ["Scout Bike Squad","Bolt pistol","T","1",3,5,1,"1","","12\""],
   ["Scout Bike Squad","Grav-pistol","T","1",3,2,1,"3","anti:2:veh","12\""],
   ["Scout Bike Squad","Hand flamer","T","3",0,4,0,"1","torrent","9\""],
@@ -565,6 +632,10 @@ const WEAPONS = [
   ["Stormtalon Gunship","➤ Typhoon missile launcher (frag)","T","6",3,4,1,"1","blast:2","48\""],
   ["Stormtalon Gunship","➤ Typhoon missile launcher (krak)","T","2",3,10,2,"D3+3","","48\""],
   ["Stormtalon Gunship","Armoured Hull","C","3",4,6,0,"1","","càc"],
+  ["Suboden Khan","Onslaught gatling cannon","T","8",2,5,0,"1","dev","24\""],
+  ["Suboden Khan","Heavy Bolt Pistol","T","1",2,5,1,"1","","18\""],
+  ["Suboden Khan","Stormtooth","C","6",2,7,3,"2","lance","càc"],
+  ["Suboden Khan","Power Sword","C","3",2,5,2,"1","sust:1 extra","càc"],
   ["Techmarine","Forge Bolter","T","3",2,5,1,"2","sust:1","24\""],
   ["Techmarine","Grav-pistol","T","2",2,2,1,"3","anti:2:veh","12\""],
   ["Techmarine","Omnissian Power Axe and Servo-arm","C","5",3,6,2,"2","","càc"],
@@ -583,6 +654,8 @@ const WEAPONS = [
   ["Thunderhawk Gunship","Thunderhawk heavy cannon","T","10",3,10,2,"3","blast:2","48\""],
   ["Thunderhawk Gunship","Turbo-laser destructor","T","3",3,20,4,"D6+6","blast:2","96\""],
   ["Thunderhawk Gunship","Twin heavy bolter","T","3",3,5,1,"2","rf:2 sust:1 twin","36\""],
+  ["Tor Garadon","Artificer Grav-gun","T","3",2,5,1,"2","anti:2:veh","18\""],
+  ["Tor Garadon","Hand of Defiance","C","5",2,12,2,"2","","càc"],
   ["Vanguard Veteran Squad","Bolt pistol","T","1",3,5,1,"1","","12\""],
   ["Vanguard Veteran Squad","Grav-pistol","T","1",3,2,1,"3","anti:2:veh","12\""],
   ["Vanguard Veteran Squad","Hand flamer","T","3",0,4,0,"1","torrent","9\""],
@@ -610,10 +683,26 @@ const WEAPONS = [
   ["Venerable Dreadnought","➤ Missile Launcher (Krak)","T","1",3,10,2,"D3+3","","48\""],
   ["Venerable Dreadnought","Armoured Feet","C","5",3,6,0,"1","","càc"],
   ["Venerable Dreadnought","Dreadnought Fist","C","5",3,12,2,"3","","càc"],
+  ["Victrix Honour Guard","Master-crafted Bolt Carbine","T","2",2,5,1,"2","rf:1 assault","24\""],
+  ["Victrix Honour Guard","Blades of Honour","C","6",2,6,2,"2","twin precision","càc"],
+  ["Victrix Honour Guard","Master-crafted Power Weapon","C","5",2,5,2,"2","","càc"],
   ["Vindicator","Demolisher Cannon","T","D3+3",3,14,3,"4","blast","24\""],
   ["Vindicator","Hunter-killer missile","T","1",2,14,3,"D3+3","oneshot","48\""],
   ["Vindicator","Storm bolter","T","2",3,5,1,"1","rf:2","24\""],
   ["Vindicator","Armoured Tracks","C","3",4,6,0,"1","","càc"],
+  ["Vulkan He’Stan","Bolt Pistol","T","1",2,5,1,"1","","12\""],
+  ["Vulkan He’Stan","Gauntlet of the Forge","T","D6+3",0,6,1,"1","torrent","12\""],
+  ["Vulkan He’Stan","Spear of Vulkan","C","6",2,7,2,"2","dev","càc"],
+  ["Wardens of Ultramar","Archeotech Laspistol","T","1",3,4,1,"1","","12\""],
+  ["Wardens of Ultramar","Astropathic Blast","T","3",3,4,1,"1","psychic blast","12\""],
+  ["Wardens of Ultramar","➤ Bolt Rifle - Focused Fire","T","1",3,6,1,"2","heavy rf:1","24\""],
+  ["Wardens of Ultramar","➤ Bolt Rifle - Saturation","T","2",3,5,1,"1","assault rf:1","24\""],
+  ["Wardens of Ultramar","Heavy Bolt Pistol","T","1",3,5,1,"1","","18\""],
+  ["Wardens of Ultramar","Ceramite Fists","C","4",3,5,0,"1","","càc"],
+  ["Wardens of Ultramar","Force Stave","C","1",2,5,2,"2","psychic","càc"],
+  ["Wardens of Ultramar","Master-crafted Power Weapon","C","5",2,5,2,"2","precision","càc"],
+  ["Wardens of Ultramar","Power Weapon","C","4",2,4,2,"1","","càc"],
+  ["Wardens of Ultramar","Ultramarian Combat Weapons","C","4",3,4,0,"1","","càc"],
   ["Whirlwind","Hunter-killer missile","T","1",2,14,3,"D3+3","oneshot","48\""],
   ["Whirlwind","Storm bolter","T","2",3,5,1,"1","rf:2","24\""],
   ["Whirlwind","Whirlwind Vengeance Launcher","T","6",3,8,2,"2","blast:2 indirect","72\""],
@@ -622,6 +711,8 @@ const WEAPONS = [
 
 /* CAT : [nom, catégorie principale] */
 const CAT = [
+  ["Adrax Agatone","Epic Hero"],
+  ["Aethon Shaan","Epic Hero"],
   ["Aggressor Squad","Infanterie"],
   ["Ancient","Personnage"],
   ["Ancient in Terminator Armour","Personnage"],
@@ -634,19 +725,25 @@ const CAT = [
   ["Bladeguard Ancient","Personnage"],
   ["Bladeguard Veteran Squad","Infanterie"],
   ["Brutalis Dreadnought","Véhicule"],
+  ["Caanok Var","Epic Hero"],
   ["Captain","Personnage"],
   ["Captain in Gravis Armour","Personnage"],
   ["Captain in Phobos Armour","Personnage"],
   ["Captain in Terminator Armour","Personnage"],
   ["Captain on Bike","Personnage"],
+  ["Captain Titus","Epic Hero"],
   ["Captain with Jump Pack","Personnage"],
+  ["Cato Sicarius","Epic Hero"],
   ["Centurion Assault Squad","Infanterie"],
   ["Centurion Devastator Squad","Infanterie"],
   ["Chaplain","Personnage"],
   ["Chaplain in Terminator Armour","Personnage"],
   ["Chaplain on Bike","Personnage"],
   ["Chaplain with Jump Pack","Personnage"],
+  ["Chief Librarian Tigurius","Epic Hero"],
   ["Company Heroes","Personnage"],
+  ["Damned Legionnaires","Infanterie"],
+  ["Darnath Lysander","Epic Hero"],
   ["Desolation Squad","Infanterie"],
   ["Dreadnought","Véhicule"],
   ["Drop Pod","Véhicule"],
@@ -668,7 +765,11 @@ const CAT = [
   ["Intercessor Squad","Battleline"],
   ["Invader ATVs","Monté"],
   ["Invictor Tactical Warsuit","Véhicule"],
+  ["Iron Father Feirros","Epic Hero"],
   ["Judiciar","Personnage"],
+  ["Kaius Konorius","Epic Hero"],
+  ["Kayvaan Shrike","Epic Hero"],
+  ["Kor’sarro Khan","Epic Hero"],
   ["Land Raider","Véhicule"],
   ["Land Raider Crusader","Véhicule"],
   ["Land Raider Excelsior","Véhicule"],
@@ -680,6 +781,7 @@ const CAT = [
   ["Lieutenant","Personnage"],
   ["Lieutenant in Phobos Armour","Personnage"],
   ["Lieutenant with Combi-weapon","Personnage"],
+  ["Marneus Calgar","Epic Hero"],
   ["Outrider Squad","Monté"],
   ["Predator Annihilator","Véhicule"],
   ["Predator Destructor","Véhicule"],
@@ -691,6 +793,7 @@ const CAT = [
   ["Repulsor Executioner","Véhicule"],
   ["Rhino","Véhicule"],
   ["Rhino Primaris","Véhicule"],
+  ["Roboute Guilliman","Epic Hero"],
   ["Scout Bike Squad","Monté"],
   ["Scout Squad","Infanterie"],
   ["Sternguard Veteran Squad","Infanterie"],
@@ -700,14 +803,19 @@ const CAT = [
   ["Stormhawk Interceptor","Véhicule"],
   ["Stormraven Gunship","Véhicule"],
   ["Stormtalon Gunship","Véhicule"],
+  ["Suboden Khan","Epic Hero"],
   ["Techmarine","Personnage"],
   ["Terminator Assault Squad","Infanterie"],
   ["Terminator Squad","Infanterie"],
   ["Thunderhawk Gunship","Véhicule"],
+  ["Tor Garadon","Epic Hero"],
   ["Vanguard Veteran Squad","Infanterie"],
   ["Vanguard Veteran Squad with Jump Packs","Infanterie"],
   ["Venerable Dreadnought","Véhicule"],
+  ["Victrix Honour Guard","Epic Hero"],
   ["Vindicator","Véhicule"],
+  ["Vulkan He’Stan","Epic Hero"],
+  ["Wardens of Ultramar","Epic Hero"],
   ["Whirlwind","Véhicule"]
 ];
 
@@ -722,7 +830,8 @@ const ATTACH = {
   "Infernus Squad",
   "Intercessor Squad",
   "Sternguard Veteran Squad",
-  "Vanguard Veteran Squad"
+  "Vanguard Veteran Squad",
+  "Victrix Honour Guard"
  ],
  "Captain in Gravis Armour": [
   "Aggressor Squad",
@@ -792,6 +901,108 @@ const ATTACH = {
   "Assault Intercessor Squad",
   "Desolation Squad",
   "Intercessor Squad"
+ ],
+ "Darnath Lysander": [
+  "Terminator Assault Squad",
+  "Terminator Squad"
+ ],
+ "Tor Garadon": [
+  "Aggressor Squad",
+  "Eradicator Squad with Heavy Bolters",
+  "Eradicator Squad with Melta Rifles",
+  "Heavy Intercessor Squad"
+ ],
+ "Caanok Var": [
+  "Terminator Assault Squad",
+  "Terminator Squad"
+ ],
+ "Iron Father Feirros": [
+  "Aggressor Squad",
+  "Eradicator Squad with Heavy Bolters",
+  "Eradicator Squad with Melta Rifles",
+  "Heavy Intercessor Squad"
+ ],
+ "Adrax Agatone": [
+  "Assault Intercessor Squad",
+  "Bladeguard Veteran Squad",
+  "Company Heroes",
+  "Infernus Squad",
+  "Intercessor Squad",
+  "Sternguard Veteran Squad",
+  "Vanguard Veteran Squad"
+ ],
+ "Vulkan He’Stan": [
+  "Assault Intercessor Squad",
+  "Bladeguard Veteran Squad",
+  "Company Heroes",
+  "Eradicator Squad with Melta Rifles",
+  "Infernus Squad",
+  "Vanguard Veteran Squad"
+ ],
+ "Kayvaan Shrike": [
+  "Assault Intercessors with Jump Packs",
+  "Vanguard Veteran Squad with Jump Packs"
+ ],
+ "Captain Titus": [
+  "Assault Intercessor Squad",
+  "Bladeguard Veteran Squad",
+  "Hellblaster Squad",
+  "Infernus Squad",
+  "Intercessor Squad",
+  "Sternguard Veteran Squad",
+  "Vanguard Veteran Squad"
+ ],
+ "Chief Librarian Tigurius": [
+  "Assault Intercessor Squad",
+  "Bladeguard Veteran Squad",
+  "Desolation Squad",
+  "Infernus Squad",
+  "Intercessor Squad",
+  "Sternguard Veteran Squad",
+  "Vanguard Veteran Squad"
+ ],
+ "Kaius Konorius": [
+  "Assault Intercessor Squad",
+  "Bladeguard Veteran Squad",
+  "Sternguard Veteran Squad",
+  "Victrix Honour Guard"
+ ],
+ "Marneus Calgar": [
+  "Aggressor Squad",
+  "Assault Intercessor Squad",
+  "Bladeguard Veteran Squad",
+  "Company Heroes",
+  "Eradicator Squad with Heavy Bolters",
+  "Eradicator Squad with Melta Rifles",
+  "Heavy Intercessor Squad",
+  "Infernus Squad",
+  "Intercessor Squad",
+  "Sternguard Veteran Squad",
+  "Terminator Assault Squad",
+  "Terminator Squad",
+  "Vanguard Veteran Squad",
+  "Victrix Honour Guard"
+ ],
+ "Cato Sicarius": [
+  "Victrix Honour Guard"
+ ],
+ "Wardens of Ultramar": [
+  "Assault Intercessor Squad",
+  "Bladeguard Veteran Squad",
+  "Intercessor Squad",
+  "Sternguard Veteran Squad",
+  "Vanguard Veteran Squad"
+ ],
+ "Kor’sarro Khan": [
+  "Assault Intercessor Squad",
+  "Bladeguard Veteran Squad",
+  "Company Heroes",
+  "Intercessor Squad",
+  "Sternguard Veteran Squad",
+  "Vanguard Veteran Squad"
+ ],
+ "Suboden Khan": [
+  "Outrider Squad"
  ]
 };
 
@@ -1674,6 +1885,276 @@ const APTITUDES = {
    "Aggressive Reconnaissance",
    "In your Shooting phase, this unit's ranged attacks that target an enemy unit that is not within 6\" of any other enemy units have +1 to wound rolls."
   ]
+ ],
+ "Damned Legionnaires": [
+  [
+   "Grim Spectres",
+   "In your Shooting phase, after this unit has shot, select one enemy unit hit by one or more of those attacks. That enemy unit must take a Battle-shock test, subtracting 1 from the result when doing so."
+  ]
+ ],
+ "Darnath Lysander": [
+  [
+   "Rampart (Once per battle, per army)",
+   "At the start of any phase, you can use this ability. If you do, this model has 2+ InSv until the end of the phase."
+  ],
+  [
+   "Icon of Obstinacy",
+   "Attacks that target this unit have -1 to hit rolls."
+  ],
+  [
+   "Leader",
+   "This model can be attached to the following units: TERMINATOR ASSAULT SQUAD, TERMINATOR SQUAD"
+  ]
+ ],
+ "Tor Garadon": [
+  [
+   "Siege Captain",
+   "This model’s attacks that target a FORTIFICATION/MONSTER/VEHICLE unit have +2 S, AP and D."
+  ],
+  [
+   "Signum Array",
+   "In your Shooting phase, you can select one visible enemy unit within 18\" of this unit. That enemy unit cannot have the benefit of cover."
+  ],
+  [
+   "Leader",
+   "This model can be attached to the following units: AGGRESSOR SQUAD, ERADICATOR SQUAD WITH HEAVY BOLTERS, ERADICATOR SQUAD WITH MELTA RIFLES, HEAVY INTERCESSOR SQUAD"
+  ]
+ ],
+ "Caanok Var": [
+  [
+   "Cold and Calculating",
+   "In your Shooting phase or the Fight phase, when this unit is selected to attack, you can select one of the following for this unit’s attacks to have: [Lethal Hits: Monster/Vehicle]. Or: [Sustained Hits 1: non-Monster/Vehicle]. Or: If the tactical doctrine is active for this unit, [Lethal Hits: Monster/Vehicle] and [Sustained Hits 1: non-Monster/Vehicle]."
+  ],
+  [
+   "Cerebrex Logic Engine",
+   "In the Declare Battle Formations step, you can select one friendly Adeptus Astartes Infantry unit. That unit has Scouts 6\"."
+  ],
+  [
+   "Leader",
+   "This model can be attached to the following units: TERMINATOR ASSAULT SQUAD, TERMINATOR SQUAD"
+  ]
+ ],
+ "Iron Father Feirros": [
+  [
+   "Master of the Forge",
+   "In your Movement phase, at the start or end of this unit’s move, you can select one friendly Adeptus Astartes Vehicle model within 3\" of this model: That VEHICLE model heals 3 wounds. That VEHICLE model’s attacks can ignore modifiers to the following until the start of your next Movement phase: BS. Hit rolls and wound rolls."
+  ],
+  [
+   "Rites of Tempering",
+   "Attacks that target this unit with a S greater than this unit’s T have -1 to wound rolls."
+  ],
+  [
+   "Iron Father",
+   "While this model is within 3\" of a friendly ADEPTUS ASTARTES VEHICLE unit, this model has Lone Operative"
+  ],
+  [
+   "Leader",
+   "This model can be attached to the following units: AGGRESSOR SQUAD, ERADICATOR SQUAD WITH HEAVY BOLTERS, ERADICATOR SQUAD WITH MELTA RIFLES, HEAVY INTERCESSOR SQUAD"
+  ]
+ ],
+ "Adrax Agatone": [
+  [
+   "Lord of the Pyroclasts",
+   "While an enemy unit is engaged with this unit, that enemy unit has -1 OC."
+  ],
+  [
+   "Unto the Anvil",
+   "This unit’s melee attacks can: Re-roll wound rolls of 1. Or: If the assault doctrine is active for this unit, re-roll wound rolls."
+  ],
+  [
+   "Leader",
+   "This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, COMPANY HEROES, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, VANGUARD VETERAN SQUAD"
+  ]
+ ],
+ "Vulkan He’Stan": [
+  [
+   "Seeker of the Unfound",
+   "The first time this model is set up on the battlefield, select one objective on the battlefield. While this model is within range of that objective, this model has: 10 OC. 5+ Ld. Feel No Pain 4+."
+  ],
+  [
+   "Forgefather",
+   "In your Shooting phase, select one visible enemy unit within 24\" of this model. Friendly ADEPTUS ASTARTES units’ [Melta]/[Torrent] attacks that target that enemy unit have +2 S."
+  ],
+  [
+   "Leader",
+   "This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, COMPANY HEROES, ERADICATOR SQUAD WITH MELTA RIFLES, INFERNUS SQUAD, VANGUARD VETERAN SQUAD"
+  ]
+ ],
+ "Aethon Shaan": [
+  [
+   "Master of Shadows",
+   "In your Command phase, you can select one friendly Adeptus Astartes Infantry unit. You can re-roll charge rolls for that unit until the start of your next Command phase."
+  ],
+  [
+   "Blackwing Mantle (Once per phase, per army)",
+   "You can target this unit with the Heroic Intervention stratagem, regardless of any other uses of that stratagem this phase. If you do: That use is -1 CP. That use does not prevent any uses of that stratagem on other units this phase."
+  ]
+ ],
+ "Kayvaan Shrike": [
+  [
+   "Trifold Path of Shadow",
+   "This unit has: Stealth. -3\" detection range."
+  ],
+  [
+   "Echo of the Ravenspire",
+   "At the end of your opponent’s Fight phase, if this unit is unengaged, you can place this unit in strategic reserves."
+  ],
+  [
+   "Leader",
+   "This model can be attached to the following units: ASSAULT INTERCESSORS WITH JUMP PACKS, VANGUARD VETERAN SQUAD WITH JUMP PACKS"
+  ]
+ ],
+ "Captain Titus": [
+  [
+   "Press the Attack",
+   "This unit’s melee attacks have: [Sustained Hits 1: non-Monster/vehicle]. Or: If the assault doctrine is active for this unit, [Sustained Hits 1]."
+  ],
+  [
+   "Righteous Fury (Once per battle, per army)",
+   "In the Fight phase, you can use this ability. If you do, this unit’s melee attacks have +1 S, and when this unit has fought: This model heals D3 wounds. Or: If this model destroyed an enemy model this phase, this model heals 2D3 wounds."
+  ],
+  [
+   "Honour of Ultramar",
+   "In the fight phase, when this model is destroyed, if this unit has not been selected to fight this phase, roll one D6: On a 2+, do not remove this model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), this model is removed from the battlefield."
+  ],
+  [
+   "Leader",
+   "This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, HELLBLASTER SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, VANGUARD VETERAN SQUAD"
+  ]
+ ],
+ "Cato Sicarius": [
+  [
+   "Captain of the Honour Guard",
+   "If your army includes a Marneus Calgar unit, replace this unit’s Leader ability with the Support ability (this unit can still be attached to the same units)."
+  ],
+  [
+   "Knight Champion of Macragge (Once per phase, per army)",
+   "In your opponent’s Movement phase, when an enemy unit ends a move within 8\" of this unit, if this unit is unengaged, this unit can make a normal move of up to 6\"."
+  ],
+  [
+   "Honour or Death",
+   "When you target this unit with the Heroic Intervention stratagem, that use is -1 CP."
+  ]
+ ],
+ "Chief Librarian Tigurius": [
+  [
+   "Chief Librarian (psyker level 3)",
+   "This model has the psychic abilities listed in the Psychic Abilities section."
+  ],
+  [
+   "Hood of Hellfire (Psychic)",
+   "This unit has Feel No Pain 4+ against psychic attacks and mortal wounds."
+  ],
+  [
+   "Leader",
+   "This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, DESOLATION SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, VANGUARD VETERAN SQUAD"
+  ]
+ ],
+ "Kaius Konorius": [
+  [
+   "Veteran Bodyguard",
+   "While this model is attached to a unit, other CHARACTER models in this unit have Feel No Pain 4+."
+  ],
+  [
+   "Calgar’s Champion",
+   "This model’s attacks that target a CHARACTER unit can: Re-roll hit rolls of 1. Re-roll wound rolls of 1."
+  ],
+  [
+   "Leader",
+   "This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, STERNGUARD VETERAN SQUAD"
+  ]
+ ],
+ "Marneus Calgar": [
+  [
+   "Codex Adept",
+   "The assault doctrine, devastator doctrine and tactical doctrine are active for this unit."
+  ],
+  [
+   "Master Tactician",
+   "In your Movement phase, you can select one visible friendly ADEPTUS ASTARTES unit within 9\" of this model, and select one combat doctrine. That combat doctrine is active for that unit until the start of your next Command phase."
+  ],
+  [
+   "Thunderhawk Insertion",
+   "In the Declare Battle Formations step, you can select one friendly Gravis/Phobos/Tacticus unit. That unit has Deep Strike."
+  ],
+  [
+   "Leader",
+   "This model can be attached to the following units: AGGRESSOR SQUAD, ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, COMPANY HEROES, ERADICATOR SQUAD WITH HEAVY BOLTERS, ERADICATOR SQUAD WITH MELTA RIFLES, HEAVY INTERCESSOR SQUAD, INFERNUS SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, TERMINATOR ASSAULT SQUAD, TERMINATOR SQUAD, VANGUARD VETERAN SQUAD"
+  ]
+ ],
+ "Roboute Guilliman": [
+  [
+   "Codex Adept",
+   "The assault doctrine, devastator doctrine and tactical doctrine are active for this unit."
+  ],
+  [
+   "Primarch of the XIII (Aura)",
+   "While a friendly ADEPTUS ASTARTES unit is within 6\" of this unit, that unit’s attacks can: Re-roll hit rolls of 1. Re-roll wound rolls of 1."
+  ],
+  [
+   "Author of the Codex",
+   "In your Movement phase, you can select one visible friendly ADEPTUS ASTARTES unit within 12\" of this model, and select one combat doctrine. That combat doctrine is active for that unit in addition to any other combat doctrines that are active for that unit until the start of your next Command phase."
+  ],
+  [
+   "Leader of Astartes",
+   "While this unit is within 3\" of a friendly Adeptus Astartes Infantry unit, this unit has Lone Operative."
+  ]
+ ],
+ "Victrix Honour Guard": [
+  [
+   "Glory of Ultramar",
+   "In your opponent’s Shooting phase, when an enemy unit has shot, if a model in this unit was destroyed by those attacks, this unit can make a surge move of up to D6\"."
+  ],
+  [
+   "Honour Guard of Macragge",
+   "Attacks that target this unit have -1 to wound rolls."
+  ],
+  [
+   "Banner of Macragge",
+   "At the end of your Movement phase, if this unit is controlling an objective, that objective is secured. (Once per battle, per army) When this unit is selected to fight, you can use this ability. If you do, this unit’s melee attacks have +1 A and S."
+  ]
+ ],
+ "Wardens of Ultramar": [
+  [
+   "Raise the Banner",
+   "At the end of your Movement phase, if this unit is controlling an objective, that objective is secured."
+  ],
+  [
+   "Strategium Command",
+   "When both players have deployed their armies, you can redeploy up to three friendly ADEPTUS ASTARTES units. When doing so, you can set those units up in strategic reserves, regardless of how many units are already in strategic reserves."
+  ],
+  [
+   "Leader",
+   "This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, VANGUARD VETERAN SQUAD"
+  ]
+ ],
+ "Kor’sarro Khan": [
+  [
+   "Trophy Taker",
+   "This unit’s attacks that target a CHARACTER unit can: Re-roll hit rolls of 1 Re-roll wound rolls of 1."
+  ],
+  [
+   "For the Khan!",
+   "This unit’s ranged attacks have [ASSAULT] This unit’s melee attacks have [LANCE]."
+  ],
+  [
+   "Leader",
+   "This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, COMPANY HEROES, INTERCESSOR SQUAD, STERNGUARD VETERAN SQUAD, VANGUARD VETERAN SQUAD"
+  ]
+ ],
+ "Suboden Khan": [
+  [
+   "Spear of Chogoris",
+   "This unit’s ranged attacks have [Assault]. When this unit is selected to make an advance move, that advance move does not prevent this unit from being eligible to declare a charge. If the assault doctrine is active for this unit, this unit has +1 to advance rolls and charge rolls."
+  ],
+  [
+   "Skilled Riders",
+   "This unit has Mobile."
+  ],
+  [
+   "Leader",
+   "This model can be attached to the following units: OUTRIDER SQUAD"
+  ]
  ]
 };
 
@@ -1911,7 +2392,9 @@ const KW = {
   "Vindicator",
   "Whirlwind"
  ],
- "monster": [],
+ "monster": [
+  "Roboute Guilliman"
+ ],
  "battleline": [
   "Assault Intercessor Squad",
   "Heavy Intercessor Squad",
@@ -1919,6 +2402,8 @@ const KW = {
  ],
  "epic": [],
  "infantry": [
+  "Adrax Agatone",
+  "Aethon Shaan",
   "Aggressor Squad",
   "Ancient",
   "Apothecary",
@@ -1927,11 +2412,17 @@ const KW = {
   "Assault Intercessors with Jump Packs",
   "Bladeguard Ancient",
   "Bladeguard Veteran Squad",
+  "Caanok Var",
   "Captain",
+  "Captain Titus",
+  "Cato Sicarius",
   "Centurion Assault Squad",
   "Centurion Devastator Squad",
   "Chaplain",
+  "Chief Librarian Tigurius",
   "Company Heroes",
+  "Damned Legionnaires",
+  "Darnath Lysander",
   "Desolation Squad",
   "Eliminator Squad",
   "Eradicator Squad with Heavy Bolters",
@@ -1943,45 +2434,70 @@ const KW = {
   "Infernus Squad",
   "Infiltrator Squad",
   "Intercessor Squad",
+  "Iron Father Feirros",
   "Judiciar",
+  "Kaius Konorius",
+  "Kayvaan Shrike",
+  "Kor’sarro Khan",
   "Librarian",
   "Lieutenant",
   "Lieutenant with Combi-weapon",
+  "Marneus Calgar",
   "Reiver Squad",
   "Scout Squad",
   "Sternguard Veteran Squad",
   "Techmarine",
   "Terminator Assault Squad",
   "Terminator Squad",
+  "Tor Garadon",
   "Vanguard Veteran Squad",
-  "Vanguard Veteran Squad with Jump Packs"
+  "Vanguard Veteran Squad with Jump Packs",
+  "Victrix Honour Guard",
+  "Vulkan He’Stan",
+  "Wardens of Ultramar"
  ],
  "character": [
+  "Adrax Agatone",
+  "Aethon Shaan",
   "Ancient",
   "Ancient in Terminator Armour",
   "Apothecary",
   "Apothecary Biologis",
   "Bladeguard Ancient",
+  "Caanok Var",
   "Captain",
+  "Captain Titus",
   "Captain in Gravis Armour",
   "Captain in Phobos Armour",
   "Captain in Terminator Armour",
   "Captain on Bike",
   "Captain with Jump Pack",
+  "Cato Sicarius",
   "Chaplain",
   "Chaplain in Terminator Armour",
   "Chaplain on Bike",
   "Chaplain with Jump Pack",
+  "Chief Librarian Tigurius",
   "Company Heroes",
+  "Darnath Lysander",
+  "Iron Father Feirros",
   "Judiciar",
+  "Kaius Konorius",
+  "Kayvaan Shrike",
+  "Kor’sarro Khan",
   "Librarian",
   "Librarian in Phobos Armour",
   "Librarian in Terminator Armour",
   "Lieutenant",
   "Lieutenant in Phobos Armour",
   "Lieutenant with Combi-weapon",
+  "Marneus Calgar",
+  "Roboute Guilliman",
+  "Suboden Khan",
   "Techmarine",
-  "Venerable Dreadnought"
+  "Tor Garadon",
+  "Venerable Dreadnought",
+  "Vulkan He’Stan"
  ],
  "gravis": [
   "Aggressor Squad",
@@ -1990,9 +2506,13 @@ const KW = {
   "Eradicator Squad with Heavy Bolters",
   "Eradicator Squad with Melta Rifles",
   "Heavy Intercessor Squad",
-  "Inceptor Squad"
+  "Inceptor Squad",
+  "Iron Father Feirros",
+  "Tor Garadon"
  ],
  "tacticus": [
+  "Adrax Agatone",
+  "Aethon Shaan",
   "Ancient",
   "Apothecary",
   "Assault Intercessor Squad",
@@ -2000,26 +2520,37 @@ const KW = {
   "Bladeguard Ancient",
   "Bladeguard Veteran Squad",
   "Captain",
+  "Captain Titus",
   "Captain with Jump Pack",
+  "Cato Sicarius",
   "Chaplain",
   "Chaplain with Jump Pack",
+  "Chief Librarian Tigurius",
   "Company Heroes",
   "Desolation Squad",
   "Hellblaster Squad",
   "Infernus Squad",
   "Intercessor Squad",
   "Judiciar",
+  "Kaius Konorius",
+  "Kor’sarro Khan",
   "Librarian",
   "Lieutenant",
   "Sternguard Veteran Squad",
   "Techmarine",
-  "Vanguard Veteran Squad with Jump Packs"
+  "Vanguard Veteran Squad with Jump Packs",
+  "Victrix Honour Guard",
+  "Vulkan He’Stan",
+  "Wardens of Ultramar"
  ],
  "terminator": [
   "Ancient in Terminator Armour",
+  "Caanok Var",
   "Captain in Terminator Armour",
   "Chaplain in Terminator Armour",
+  "Darnath Lysander",
   "Librarian in Terminator Armour",
+  "Marneus Calgar",
   "Terminator Assault Squad",
   "Terminator Squad"
  ],
@@ -2029,6 +2560,7 @@ const KW = {
   "Incursor Squad",
   "Infiltrator Squad",
   "Invictor Tactical Warsuit",
+  "Kayvaan Shrike",
   "Librarian in Phobos Armour",
   "Lieutenant in Phobos Armour",
   "Lieutenant with Combi-weapon",
@@ -2046,7 +2578,8 @@ const KW = {
   "Chaplain on Bike",
   "Invader ATVs",
   "Outrider Squad",
-  "Scout Bike Squad"
+  "Scout Bike Squad",
+  "Suboden Khan"
  ],
  "walker": [
   "Ballistus Dreadnought",
@@ -2057,10 +2590,12 @@ const KW = {
   "Venerable Dreadnought"
  ],
  "fly": [
+  "Aethon Shaan",
   "Assault Intercessors with Jump Packs",
   "Captain with Jump Pack",
   "Chaplain with Jump Pack",
   "Inceptor Squad",
+  "Kayvaan Shrike",
   "Land Speeder",
   "Storm Speeder Hailstrike",
   "Storm Speeder Hammerstrike",
@@ -2086,17 +2621,23 @@ const KW = {
  "deathwing": [],
  "ravenwing": [],
  "grenades": [
+  "Damned Legionnaires",
   "Land Raider Crusader",
   "Land Raider Redeemer"
  ],
  "explosives": [
+  "Adrax Agatone",
+  "Aethon Shaan",
   "Ancient",
   "Assault Intercessor Squad",
   "Bladeguard Ancient",
   "Bladeguard Veteran Squad",
   "Captain",
+  "Captain Titus",
   "Captain on Bike",
+  "Cato Sicarius",
   "Chaplain",
+  "Chief Librarian Tigurius",
   "Company Heroes",
   "Desolation Squad",
   "Eliminator Squad",
@@ -2108,6 +2649,9 @@ const KW = {
   "Infernus Squad",
   "Infiltrator Squad",
   "Intercessor Squad",
+  "Kaius Konorius",
+  "Kayvaan Shrike",
+  "Kor’sarro Khan",
   "Land Raider Crusader",
   "Land Raider Redeemer",
   "Librarian",
@@ -2118,8 +2662,11 @@ const KW = {
   "Scout Bike Squad",
   "Scout Squad",
   "Sternguard Veteran Squad",
+  "Suboden Khan",
   "Techmarine",
-  "Vanguard Veteran Squad"
+  "Vanguard Veteran Squad",
+  "Vulkan He’Stan",
+  "Wardens of Ultramar"
  ]
 };
 
@@ -2206,7 +2753,26 @@ const SOCLES = {
  "Company Heroes": "40",
  "Eradicator Squad with Heavy Bolters": "40",
  "Land Speeder": "105x70",
- "Invader ATVs": "coque"
+ "Invader ATVs": "coque",
+ "Damned Legionnaires": "25",
+ "Darnath Lysander": "50",
+ "Tor Garadon": "40",
+ "Caanok Var": "50",
+ "Iron Father Feirros": "40",
+ "Adrax Agatone": "40",
+ "Vulkan He’Stan": "40",
+ "Aethon Shaan": "50",
+ "Kayvaan Shrike": "40",
+ "Captain Titus": "40",
+ "Cato Sicarius": "40",
+ "Chief Librarian Tigurius": "40",
+ "Kaius Konorius": "40",
+ "Marneus Calgar": "50",
+ "Roboute Guilliman": "60",
+ "Victrix Honour Guard": "40",
+ "Wardens of Ultramar": "28.5",
+ "Kor’sarro Khan": "40",
+ "Suboden Khan": "90 x 52"
 };
 
 /* ABIMEES : au-dessous de ce nombre de PV, le profil est dégradé.

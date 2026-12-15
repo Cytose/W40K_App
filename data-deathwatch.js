@@ -66,6 +66,7 @@ const UNITS = [
   ["Chaplain with Jump Pack",12,5,3,4,4,[1],{"1": 75},0,"Meneur",0,"",1,"5+"],
   ["Company Heroes",6,5,3,0,4,[4],[[1, {"4": 135}], [2, {"4": 155}]],0,"",0,"",2,"6+"],
   ["Corvus Blackstar",14,10,3,0,14,[1],{"1": 180},0,"",0,"",0,"6+"],
+  ["Damned Legionnaires",6,4,3,4,2,[10],[[1, {"10": 165}], [2, {"10": 180}]],0,"",0,"",1,"6+"],
   ["Deathwatch Terminator Squad",5,6,2,4,3,[5, 10],[[1, {"5": 190, "10": 400}], [3, {"5": 230, "10": 440}]],0,"",0,"",1,"6+"],
   ["Deathwatch Veterans",6,5,3,0,2,[5, 10],{"5": 115, "10": 220},0,"",0,"",2,"6+"],
   ["Decimus Kill Team",6,5,3,0,2,[5, 10],{"5": 110, "10": 210},0,"",0,"",2,"6+"],
@@ -273,6 +274,19 @@ const WEAPONS = [
   ["Corvus Blackstar","Twin assault cannon","T","6",3,6,2,"1","sust:1 twin","24\""],
   ["Corvus Blackstar","Twin lascannon","T","1",3,12,3,"D3+3","twin","48\""],
   ["Corvus Blackstar","Armoured Hull","C","3",4,6,0,"1","","càc"],
+  ["Damned Legionnaires","Bolt pistol","T","1",3,4,0,"1","ignorescover pistol","12\""],
+  ["Damned Legionnaires","Boltgun","T","2",3,4,0,"1","ignorescover","24\""],
+  ["Damned Legionnaires","Flamer","T","D6",0,4,0,"1","ignorescover torrent","12\""],
+  ["Damned Legionnaires","Heavy flamer","T","D6",0,5,1,"1","ignorescover torrent","12\""],
+  ["Damned Legionnaires","Meltagun","T","1",3,9,4,"D6","melta:2","12\""],
+  ["Damned Legionnaires","Multi-melta","T","2",4,9,4,"D6","heavy melta:2","18\""],
+  ["Damned Legionnaires","➤ Plasma gun - Standard","T","1",3,7,2,"1","rf:1","24\""],
+  ["Damned Legionnaires","➤ Plasma gun - Supercharge","T","1",3,8,3,"2","hazardous rf:1","24\""],
+  ["Damned Legionnaires","➤ Plasma pistol - Standard","T","1",3,7,2,"1","pistol","12\""],
+  ["Damned Legionnaires","➤ Plasma pistol - Supercharge","T","1",3,8,3,"2","hazardous pistol","12\""],
+  ["Damned Legionnaires","Astartes chainsword","C","5",3,4,1,"1","","càc"],
+  ["Damned Legionnaires","Close combat weapon","C","3",3,4,0,"1","","càc"],
+  ["Damned Legionnaires","Power weapon","C","3",3,5,2,"1","","càc"],
   ["Deathwatch Terminator Squad","Assault Cannon","T","6",3,6,2,"1","sust:1","24\""],
   ["Deathwatch Terminator Squad","Heavy Flamer","T","3",0,5,1,"1","blast:2 torrent","12\""],
   ["Deathwatch Terminator Squad","Storm bolter","T","2",3,5,1,"1","rf:2","24\""],
@@ -746,6 +760,7 @@ const CAT = [
   ["Chaplain with Jump Pack","Personnage"],
   ["Company Heroes","Personnage"],
   ["Corvus Blackstar","Véhicule"],
+  ["Damned Legionnaires","Infanterie"],
   ["Deathwatch Terminator Squad","Infanterie"],
   ["Deathwatch Veterans","Battleline"],
   ["Decimus Kill Team","Battleline"],
@@ -1874,6 +1889,12 @@ const APTITUDES = {
    "Purgatus Quarry",
    "At the start of the first battle round, select up to one enemy unit to be this unit’s hunted:\n\n\n- This unit’s attacks that target this unit’s hunted unit can re-roll wound rolls of 1.\n- Each time this unit’s hunted is destroyed, select up to one enemy unit to be this unit’s hunted."
   ]
+ ],
+ "Damned Legionnaires": [
+  [
+   "Grim Spectres",
+   "In your Shooting phase, after this unit has shot, select one enemy unit hit by one or more of those attacks. That enemy unit must take a Battle-shock test, subtracting 1 from the result when doing so."
+  ]
  ]
 };
 
@@ -2076,6 +2097,7 @@ const KW = {
   "Centurion Devastator Squad",
   "Chaplain",
   "Company Heroes",
+  "Damned Legionnaires",
   "Deathwatch Terminator Squad",
   "Deathwatch Veterans",
   "Decimus Kill Team",
@@ -2254,6 +2276,7 @@ const KW = {
  "deathwing": [],
  "ravenwing": [],
  "grenades": [
+  "Damned Legionnaires",
   "Fortis Kill Team",
   "Indomitor Kill Team",
   "Land Raider Crusader",
@@ -2391,7 +2414,8 @@ const SOCLES = {
  "Spectrus Kill Team": "32",
  "Talonstrike Kill Team": "32",
  "Watch Captain Artemis": "32",
- "Watch Master": "32"
+ "Watch Master": "32",
+ "Damned Legionnaires": "25"
 };
 
 /* ABIMEES : au-dessous de ce nombre de PV, le profil est dégradé.
