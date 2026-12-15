@@ -1,7 +1,7 @@
 /* LES OPTIONS QUI SE PAIENT
 
    Le Munitorum fait payer certaines options (« Wargear options ») en plus
-   du barème : 25 points par Praesidium Shield sur un Shield-Captain. Ce
+   du barème : 35 points par Praesidium Shield (MFM v1.7) sur un Shield-Captain. Ce
    test vérifie que la liste les compte, qu'elle les retire quand l'option
    part, et qu'elle les annonce à côté de l'option.
 
@@ -28,21 +28,21 @@ await p.fill('#nlQ', 'custodes'); await p.locator('#nlFactions .nl-fac').first()
 await p.locator('#nlDetach .chip').first().click();
 await p.click('#nlGo'); await p.waitForTimeout(400);
 await p.fill('#uSearch', 'shield-captain');
-eq('le catalogue annonce 205 avec le bouclier d\'office',
-  /×1 · 205 pts/.test(await p.locator('#uList .opt').filter({hasText: /^Shield-Captain\s*×1/}).first().innerText()), true);
+eq('le catalogue annonce 215 avec le bouclier d\'office',
+  /×1 · 215 pts/.test(await p.locator('#uList .opt').filter({hasText: /^Shield-Captain\s*×1/}).first().innerText()), true);
 await p.locator('#uList .opt').filter({hasText: /^Shield-Captain\s*×1/}).first().click();
 await p.waitForTimeout(200);
 const ligne = await p.locator('#uListeCorps .pl-l').first().innerText();
-eq('ajouté du catalogue, pyrithite et bouclier d\'office : 180 + 25', /\b205\b/.test(ligne), true);
+eq('ajouté du catalogue, pyrithite et bouclier d\'office : 180 + 35', /\b215\b/.test(ligne), true);
 eq('la hache rend le bouclier', await ess([SC([{s:0, o:3, n:1}])]), 180);
-eq('la lame Paragon le garde', await ess([SC([{s:0, o:1, n:1}])]), 205);
-eq('le second Shield-Captain : 200 + 25', await ess([SC([{s:0, o:0, n:1}]),
-  {...SC([{s:0, o:0, n:1}]), id: 2}]), 205 + 225);
-eq('l\'option annonce son prix et ce qu\'il paie', /Praesidium Shield \+25 pts/.test(await p.evaluate(() => ROSTER.prixOption("Shield-Captain", 0, 0))), true);
+eq('la lame Paragon le garde', await ess([SC([{s:0, o:1, n:1}])]), 215);
+eq('le second Shield-Captain : 200 + 35', await ess([SC([{s:0, o:0, n:1}]),
+  {...SC([{s:0, o:0, n:1}]), id: 2}]), 215 + 235);
+eq('l\'option annonce son prix et ce qu\'il paie', /Praesidium Shield \+35 pts/.test(await p.evaluate(() => ROSTER.prixOption("Shield-Captain", 0, 0))), true);
 eq('une option gratuite n\'annonce rien', await p.evaluate(() => ROSTER.prixOption("Shield-Captain", 0, 2)), '');
 const lo3 = await p.evaluate(() => ROSTER.loDefaut("Custodian Guard Sodality", 3));
 eq('rattaché comme personnage, il paie aussi', await ess([{id: 3, name: "Custodian Guard Sodality", size: 3,
-  lo: lo3, chars: [{name: "Shield-Captain", lo: [{s:0, o:0}]}], sel: true}]), 240 + 180 + 25);
+  lo: lo3, chars: [{name: "Shield-Captain", lo: [{s:0, o:0}]}], sel: true}]), 230 + 180 + 35);
 
 console.log('\n== 2. une escouade compte ses figurines ==');
 eq('Terminator Assault Squad : 4 boucliers à 5', await p.evaluate(() => ROSTER.optionsUnite("spacemarines",
@@ -58,12 +58,12 @@ await p.reload(); await p.waitForTimeout(1000);
 await p.evaluate(() => document.querySelector('.uligne[data-uid="1"] .pl-n').click());
 await p.waitForTimeout(300);
 const cases = await p.evaluate(() => [...document.querySelectorAll('#cardUnits .membre')].map(e => e.innerText));
-eq('la case du meneur : 180 + 25', cases.some(t => /Shield-Captain[\s\S]*\b205 pts/.test(t)), true);
+eq('la case du meneur : 180 + 35', cases.some(t => /Shield-Captain[\s\S]*\b215 pts/.test(t)), true);
 await p.evaluate(() => [...document.querySelectorAll('#cardUnits .membre')]
   .find(e => /Shield-Captain/.test(e.innerText)).click());
 await p.waitForTimeout(300);
 eq('son en-tête aussi', await p.evaluate(() =>
-  document.querySelector('#cardUnits .rhead .rpts').innerText.trim()), '205 pts');
+  document.querySelector('#cardUnits .rhead .rpts').innerText.trim()), '215 pts');
 
 console.log('\n== 4. chaque entrée tombe sur une vraie option ==');
 eq('aucune entrée orpheline', (await p.evaluate(() => ROSTER.optionsOrphelines())).join(' '), '');
