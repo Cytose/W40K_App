@@ -309,7 +309,7 @@ const cartes = await p.evaluate(() => ({
   noms: [...document.querySelectorAll('.lcard .li i')].map(e => e.textContent)
 }));
 T('la faction en service est celle de la liste ouverte', cartes.service, 'necrons');
-T('la liste nécrone est chiffrée', cartes.pts[0], 130);
+T('la liste nécrone est chiffrée', cartes.pts[0], 120);  // 10 Immortels, MFM v1.7
 T('celle d\'une autre faction aussi, et pas à zéro', cartes.pts[1], 270);
 T('chaque carte dit de quelle armée elle est',
   cartes.noms.map(t => t.split(' · ')[0]), ['Nécrons', 'Adeptus Custodes']);

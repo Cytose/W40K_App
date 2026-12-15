@@ -45,9 +45,9 @@ eq('rattaché comme personnage, il paie aussi', await ess([{id: 3, name: "Custod
   lo: lo3, chars: [{name: "Shield-Captain", lo: [{s:0, o:0}]}], sel: true}]), 230 + 180 + 35);
 
 console.log('\n== 2. une escouade compte ses figurines ==');
-eq('Terminator Assault Squad : 4 boucliers à 5', await p.evaluate(() => ROSTER.optionsUnite("spacemarines",
+eq('Terminator Assault Squad : 4 boucliers à 10 (MFM v1.7)', await p.evaluate(() => ROSTER.optionsUnite("spacemarines",
   {name: "Terminator Assault Squad", size: 5, chars: [],
-   lo: [{s:0, o:1, n:1}, {s:1, o:0, n:3}, {s:1, o:1, n:1}]})), 20);
+   lo: [{s:0, o:1, n:1}, {s:1, o:0, n:3}, {s:1, o:1, n:1}]})), 40);
 
 console.log('\n== 3. le réglage montre ce que coûte le membre, bouclier compris ==');
 await p.evaluate(lo => { localStorage.setItem('mathhammer.lists.v1',
