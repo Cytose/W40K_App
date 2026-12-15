@@ -45,44 +45,44 @@ const UNITS = [
   ["Be'lakor",12,11,3,4,20,[1],{"1": 390},0,"",0,"",5,"6+"],
   ["Beasts of Nurgle",6,9,6,5,7,[1, 2],{"1": 80, "2": 150},0,"",0,"",3,"7+"],
   ["Bloodcrushers",10,7,3,5,4,[3, 6],[[1, {"3": 95, "6": 210}], [3, {"3": 135, "6": 250}]],0,"",0,"",2,"7+"],
-  ["Bloodletters",8,4,7,5,1,[10],{"10": 110},0,"",0,"",2,"7+"],
-  ["Bloodmaster",8,4,5,4,4,[1],{"1": 65},0,"Meneur",0,"",1,"7+"],
-  ["Bloodthirster",12,11,3,4,18,[1],[[1, {"1": 320}], [3, {"1": 335}]],0,"",0,"",5,"6+"],
-  ["Blue Horrors",6,3,7,4,1,[10],{"10": 125},0,"",0,"",1,"8+"],
-  ["Burning Chariot",12,8,7,4,9,[1],{"1": 115},0,"",0,"",3,"7+"],
+  ["Bloodletters",8,4,7,5,1,[10],{"10": 100},0,"",0,"",2,"7+"],
+  ["Bloodmaster",8,4,5,4,4,[1],{"1": 55},0,"Meneur",0,"",1,"7+"],
+  ["Bloodthirster",12,11,3,4,18,[1],[[1, {"1": 310}], [3, {"1": 325}]],0,"",0,"",5,"6+"],
+  ["Blue Horrors",6,3,7,4,1,[10],{"10": 115},0,"",0,"",1,"8+"],
+  ["Burning Chariot",12,8,7,4,9,[1],{"1": 105},0,"",0,"",3,"7+"],
   ["Changecaster",6,3,6,4,3,[1],{"1": 60},0,"Meneur",0,"",1,"7+"],
-  ["Contorted Epitome",9,6,5,4,8,[1],[[1, {"1": 115}], [3, {"1": 125}]],0,"Meneur",0,"",2,"7+"],
-  ["Daemon Prince of Chaos",8,10,2,4,10,[1],{"1": 165},0,"",0,"",3,"6+"],
-  ["Daemon Prince of Chaos with wings",12,9,2,4,10,[1],{"1": 190},0,"",0,"",3,"6+"],
-  ["Daemonettes",9,3,7,5,1,[10],{"10": 100},0,"",0,"",2,"7+"],
+  ["Contorted Epitome",9,6,5,4,8,[1],[[1, {"1": 100}], [3, {"1": 110}]],0,"Meneur",0,"",2,"7+"],
+  ["Daemon Prince of Chaos",8,10,2,4,10,[1],{"1": 190},0,"",0,"",3,"6+"],
+  ["Daemon Prince of Chaos with wings",12,9,2,4,10,[1],{"1": 175},0,"",0,"",3,"6+"],
+  ["Daemonettes",9,3,7,5,1,[10],{"10": 90},0,"",0,"",2,"7+"],
   ["Epidemius",5,5,6,5,8,[1],{"1": 80},0,"Meneur",0,"",2,"7+"],
   ["Exalted Flamer",9,4,7,4,6,[1],{"1": 65},0,"Meneur",0,"",1,"7+"],
   ["Fateskimmer",12,7,6,4,9,[1],{"1": 95},0,"Meneur",0,"",3,"7+"],
   ["Feculent Gnarlmaw",0,9,4,0,9,[1],{"1": 100},0,"",0,"",0,"7+"],
-  ["Fiends",12,5,7,5,4,[3, 6],[[1, {"3": 90, "6": 190}], [3, {"3": 115, "6": 215}]],0,"",0,"",2,"7+"],
+  ["Fiends",12,5,7,5,4,[3, 6],[[1, {"3": 90, "6": 180}], [3, {"3": 115, "6": 205}]],0,"",0,"",2,"7+"],
   ["Flamers",9,4,7,4,3,[3, 6],{"3": 65, "6": 130},0,"",0,"",1,"7+"],
   ["Flesh Hounds",12,4,7,5,2,[5, 10],{"5": 80, "10": 150},0,"",0,"",1,"7+"],
   ["Fluxmaster",12,4,6,4,4,[1],{"1": 70},0,"Meneur",0,"",1,"7+"],
   ["Furies",12,3,7,5,1,[5, 10],{"5": 40, "10": 80},0,"",1,"",1,"8+"],
   ["Giant Chaos Spawn",10,8,4,5,10,[1],{"1": 130},0,"",1,"",3,"7+"],
-  ["Great Unclean One",7,12,5,4,20,[1],[[1, {"1": 265}], [3, {"1": 280}]],0,"",0,"",5,"6+"],
+  ["Great Unclean One",7,12,5,4,20,[1],[[1, {"1": 255}], [3, {"1": 270}]],0,"",0,"",5,"6+"],
   ["Hellflayers",14,6,5,5,7,[1, 2],{"1": 80, "2": 160},0,"",0,"",3,"7+"],
   ["Herald of Slaanesh on Steed of Slaanesh",14,4,7,5,4,[1],{"1": 70},0,"Meneur",1,"",2,"7+"],
   ["Horticulous Slimux",6,10,3,4,10,[1],{"1": 120},0,"Meneur",0,"",2,"7+"],
   ["Infernal Enrapturess",9,3,7,5,3,[1],{"1": 60},0,"Meneur",0,"",1,"7+"],
-  ["Kairos Fateweaver",12,10,6,4,20,[1],{"1": 305},0,"",0,"",5,"6+"],
+  ["Kairos Fateweaver",12,10,6,4,20,[1],{"1": 285},0,"",0,"",5,"6+"],
   ["Karanak",12,4,7,4,5,[1],{"1": 70},0,"Meneur",0,"",3,"7+"],
   ["Keeper of Secrets",14,10,5,4,18,[1],[[1, {"1": 265}], [3, {"1": 280}]],0,"",0,"",5,"6+"],
-  ["Lord of Change",12,10,6,4,18,[1],[[1, {"1": 320}], [3, {"1": 340}]],0,"",0,"",5,"6+"],
-  ["Nurglings",5,3,7,5,4,[3, 6],{"3": 45, "6": 90},0,"",0,"",0,"8+"],
+  ["Lord of Change",12,10,6,4,18,[1],[[1, {"1": 310}], [3, {"1": 330}]],0,"",0,"",5,"6+"],
+  ["Nurglings",5,3,7,5,4,[3, 6],{"3": 40, "6": 90},0,"",0,"",0,"8+"],
   ["Pink Horrors",6,3,7,4,1,[10],{"10": 150},0,"",0,"",1,"8+"],
-  ["Plague Drones",10,8,6,5,5,[3, 6],{"3": 110, "6": 220},0,"",0,"",2,"7+"],
+  ["Plague Drones",10,8,6,5,5,[3, 6],{"3": 100, "6": 200},0,"",0,"",2,"7+"],
   ["Plague Toads",7,8,6,5,4,[3],{"3": 120},0,"",1,"",2,"7+"],
-  ["Plaguebearers",5,5,7,5,2,[10],{"10": 115},0,"",0,"",2,"7+"],
+  ["Plaguebearers",5,5,7,5,2,[10],{"10": 105},0,"",0,"",2,"7+"],
   ["Pox Riders",7,8,6,5,5,[3],{"3": 160},0,"",1,"",2,"7+"],
   ["Poxbringer",5,5,7,5,5,[1],[[1, {"1": 60}], [3, {"1": 70}]],0,"Meneur",0,"",1,"7+"],
   ["Rendmaster on Blood Throne",8,9,4,4,9,[1],[[1, {"1": 160}], [3, {"1": 180}]],0,"",0,"",3,"7+"],
-  ["Rotigus",7,12,5,4,22,[1],{"1": 280},0,"",0,"",5,"6+"],
+  ["Rotigus",7,12,5,4,22,[1],{"1": 270},0,"",0,"",5,"6+"],
   ["Scabeiathrax the Bloated",7,12,5,4,22,[1],{"1": 275},0,"",1,"",5,"6+"],
   ["Screamers",14,4,6,4,3,[3, 6],{"3": 80, "6": 160},0,"",0,"",1,"7+"],
   ["Seekers",14,4,7,5,2,[5, 10],{"5": 85, "10": 155},0,"",0,"",1,"7+"],
@@ -93,12 +93,13 @@ const UNITS = [
   ["Skullmaster",10,7,3,4,6,[1],{"1": 85},0,"Meneur",0,"",2,"7+"],
   ["Skulltaker",8,4,4,4,5,[1],{"1": 85},0,"Meneur",0,"",1,"7+"],
   ["Sloppity Bilepiper",5,5,7,5,5,[1],{"1": 55},0,"Meneur",0,"",1,"7+"],
+  ["Soul Grinder",8,11,3,4,14,[1],[[1, {"1": 180}], [3, {"1": 195}]],0,"",0,"",5,"7+"],
   ["Spined Chaos Beast",10,10,4,5,12,[1],{"1": 145},0,"",1,"",4,"7+"],
   ["Spoilpox Scrivener",5,5,7,5,5,[1],{"1": 60},0,"Meneur",0,"",1,"6+"],
   ["Syll'esske",9,6,6,4,9,[1],{"1": 120},0,"Meneur",0,"",2,"6+"],
   ["The Blue Scribes",12,4,6,4,6,[1],{"1": 75},0,"",0,"",2,"8+"],
-  ["The Changeling",6,3,7,4,5,[1],{"1": 105},0,"",0,"",1,"7+"],
-  ["The Masque of Slaanesh",9,3,7,4,4,[1],{"1": 95},0,"",0,"",1,"7+"],
+  ["The Changeling",6,3,7,4,5,[1],{"1": 95},0,"",0,"",1,"7+"],
+  ["The Masque of Slaanesh",9,3,7,4,4,[1],{"1": 85},0,"",0,"",1,"7+"],
   ["Tormentbringer",14,6,5,4,12,[1],{"1": 135},0,"Meneur",0,"",3,"7+"],
   ["Tranceweaver",9,3,7,5,3,[1],{"1": 60},0,"Meneur",0,"",1,"7+"],
   ["Zarakynel",14,10,5,4,20,[1],{"1": 320},0,"",1,"",5,"6+"]
@@ -243,6 +244,14 @@ const WEAPONS = [
   ["Skullmaster","Juggernaut's bladed horn","C","4",4,6,1,"1","extra lance","càc"],
   ["Skulltaker","The Slayer Sword","C","6",2,6,2,"3","dev precision","càc"],
   ["Sloppity Bilepiper","Marotter","C","4",3,5,0,"1","lethal","càc"],
+  ["Soul Grinder","Harvester cannon","T","3",3,10,1,"3","","36\""],
+  ["Soul Grinder","Torrent of burning blood","T","2D6",0,5,1,"1","ignorescover torrent","12\""],
+  ["Soul Grinder","Phlegm bombardment","T","D6+1",3,7,1,"2","blast indirect lethal","36\""],
+  ["Soul Grinder","Scream of despair","T","6",3,9,2,"2","dev sust:1","24\""],
+  ["Soul Grinder","Warp gaze","T","D3",3,12,2,"D6+2","blast","48\""],
+  ["Soul Grinder","Iron claw","C","5",3,16,3,"D6+2","","càc"],
+  ["Soul Grinder","Warpclaw","C","6",3,8,1,"2","extra","càc"],
+  ["Soul Grinder","Warpsword","C","3",3,8,2,"D6","extra","càc"],
   ["Spined Chaos Beast","Jagged claws and tusked maw","C","6",3,12,2,"3","","càc"],
   ["Spoilpox Scrivener","Disgusting Sneezes","T","D6",0,3,0,"1","pistol torrent","6\""],
   ["Spoilpox Scrivener","Plaguesword and distended maw","C","6",3,5,1,"1","lethal","càc"],
@@ -322,6 +331,7 @@ const CAT = [
   ["Skullmaster","Personnage"],
   ["Skulltaker","Epic Hero"],
   ["Sloppity Bilepiper","Personnage"],
+  ["Soul Grinder","Véhicule"],
   ["Spined Chaos Beast","Monstre"],
   ["Spoilpox Scrivener","Personnage"],
   ["Syll'esske","Epic Hero"],
@@ -1979,6 +1989,12 @@ const APTITUDES = {
    "Warp Rifts",
    "Each time a LEGIONES DAEMONICA unit from your army is set up on the battlefield using the Deep Strike ability, if it is set up wholly within your army’s Shadow of Chaos, and/or if it is set up wholly within 6\" of one or more friendly BLOODTHIRSTER, GREAT UNCLEAN ONE, KAIROS FATEWEAVER, KEEPER OF SECRETS, LORD OF CHANGE, ROTIGUS, SHALAXI HELBANE or SKARBRAND units with which it shares the KHORNE, TZEENTCH, NURGLE or SLAANESH keyword, it can be set up anywhere that is more than 6\" horizontally away from all enemy models, instead of more than 8\"."
   ]
+ ],
+ "Soul Grinder": [
+  [
+   "Scuttling Walker",
+   "Each time this model makes a Normal or Advance move, it can move over friendly Monster and Vehicle models and terrain features that are 4\" or less in height as if they were not there."
+  ]
  ]
 };
 
@@ -2098,7 +2114,9 @@ const STRATS = [
 /* KW : les mots-clés dont les règles de détachement se servent,
    déduits des catégories du catalogue */
 const KW = {
- "vehicle": [],
+ "vehicle": [
+  "Soul Grinder"
+ ],
  "monster": [
   "Bloodthirster",
   "Daemon Prince of Chaos",
@@ -2252,7 +2270,8 @@ const SOCLES = {
  "Daemonettes": "25",
  "Fiends": "75x42",
  "Seekers": "60x35.5",
- "Hellflayers": "120x92"
+ "Hellflayers": "120x92",
+ "Soul Grinder": "160"
 };
 
 /* ABIMEES : au-dessous de ce nombre de PV, le profil est dégradé.

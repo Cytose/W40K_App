@@ -59,7 +59,7 @@ T('les trois unités ont survécu à la relecture', stock,
   ['Custodian Guard Sodality', 'Allarus Custodians', 'Vertus Praetors']);
 
 /* ---- le total de points, calculé par l'application ---- */
-/* Custodian Guard Sodality ×3 = 240, Allarus ×3 = 165, Vertus Praetors ×3 : on
+/* Custodian Guard Sodality ×3 = 230, Allarus ×3 = 165, Vertus Praetors ×3 : on
    ne fige pas le troisième, on demande à la table ce qu'elle en dit et
    on vérifie que l'écran affiche la somme. C'est l'écran qu'on éprouve,
    pas le Munitorum. */
@@ -70,7 +70,7 @@ const pts = await p.evaluate(() => {
   return { attendu: somme, affiche: b ? b.textContent.trim() : '—' };
 });
 T('le prix des Gardes Custodiens ×3', await p.evaluate(() =>
-  ptsPour(UNITS.find(u => u[0] === 'Custodian Guard Sodality'), 3, 1)), 240);
+  ptsPour(UNITS.find(u => u[0] === 'Custodian Guard Sodality'), 3, 1)), 230);
 T("l'écran affiche le total de la liste", pts.affiche, v => v.startsWith(String(pts.attendu)));
 
 /* le seuil de réquisition : la 4e copie coûte plus cher, et l'application

@@ -58,10 +58,10 @@ const UNITS = [
   ["Ironkin Steeljacks with Melee Weapons",5,6,2,0,3,[3, 6],[[1, {"3": 75, "6": 150}], [3, {"3": 85, "6": 160}]],0,"",0,"",1,"7+"],
   ["Kapricus Carrier",12,7,4,0,7,[1],[[1, {"1": 70}], [4, {"1": 80}]],0,"",0,"",2,"7+"],
   ["Kapricus Defenders",12,7,4,0,7,[1, 2],[[1, {"1": 75, "2": 150}], [3, {"1": 95, "2": 170}]],0,"",0,"",2,"7+"],
-  ["Kâhl",5,5,3,4,4,[1],{"1": 65},0,"Meneur",0,"",1,"7+"],
+  ["Kâhl",5,5,3,4,4,[1],{"1": 75},0,"Meneur",0,"",1,"7+"],
   ["Memnyr Strategist",5,5,4,0,4,[1],{"1": 45},0,"Meneur",0,"",1,"7+"],
   ["Sagitaur",12,9,3,0,9,[1],[[1, {"1": 85}], [4, {"1": 95}]],0,"",0,"",2,"7+"],
-  ["Ûthar the Destined",5,5,3,4,5,[1],{"1": 100},0,"Meneur",0,"",1,"6+"]
+  ["Ûthar the Destined",5,5,3,4,5,[1],{"1": 80},0,"Meneur",0,"",1,"6+"]
 ];
 
 /* WEAPONS : [unité, arme, "T"|"C", A, CT/CC, F, PA, D, drapeaux, portée] */
@@ -759,8 +759,8 @@ const ENHANCEMENTS = [
   ["Quake Multigenerator",15,"Hearthband","In your Shooting phase, after the bearer has shot, select one enemy unit (excluding TITANIC units) hit by one or more of those attacks. Until the start of your next turn, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll.",{"c": "f", "k": ["Kâhl", "Ûthar the Destined"]}],
   ["Calculated Tenacity",15,"Hearthfyre Arsenal","While the bearer is leading a unit, add 1 to the Objective Control characteristic of models in that unit.",{"c": "f", "k": ["Brôkhyr Iron-master", "Memnyr Strategist"]}],
   ["Fârstrydr Node",20,"Hearthfyre Arsenal","Iron-master or Memnyr Strategist model only. Models in the bearer’s unit have the Deep Strike ability.",{"c": "f", "k": ["Brôkhyr Iron-master", "Memnyr Strategist"]}],
-  ["Graviton Vault",5,"Hearthfyre Arsenal","In your Shooting phase, after the bearer has shot, and in the Fight phase, after the bearer has fought, select one enemy Monster or Vehicle unit hit by one or more of those attacks. Until the start of your next turn, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll.",{"c": "f", "k": ["Brôkhyr Iron-master"]}],
-  ["Mantle of Elders",10,"Hearthfyre Arsenal","Each time the bearer's unit is selected to shoot, if you spend YP using the Optimal Application Detachment rule when doing so, you can roll one D6: on a 2+, you gain 1YP.",{"c": "f", "k": ["Memnyr Strategist"]}],
+  ["Graviton Vault",10,"Hearthfyre Arsenal","In your Shooting phase, after the bearer has shot, and in the Fight phase, after the bearer has fought, select one enemy Monster or Vehicle unit hit by one or more of those attacks. Until the start of your next turn, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll.",{"c": "f", "k": ["Brôkhyr Iron-master"]}],
+  ["Mantle of Elders",15,"Hearthfyre Arsenal","Each time the bearer's unit is selected to shoot, if you spend YP using the Optimal Application Detachment rule when doing so, you can roll one D6: on a 2+, you gain 1YP.",{"c": "f", "k": ["Memnyr Strategist"]}],
   ["High Kâhl",30,"Hearthguard Covenant","Each time a model in the bearer’s unit is destroyed by a melee attack, if it has not fought this phase, roll one D6: on a 4+, do not remove it from play. The destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play.",{"c": "f", "k": ["Kâhl"]}],
   ["Ironskein",10,"Hearthguard Covenant","Add 2 to the bearer’s Wounds characteristic.",{"c": "f", "k": ["Kâhl"]}],
   ["Asset Manipulator",25,"Mercenary Oathband","At the start of the Command phase, you can spend 3YP. If you do, until the end of the turn, while an enemy unit is within 3” of the bearer, subtract 1 from the Objective Control characteristic of models in that enemy unit.",{"c": "f", "k": ["Arkanyst Evaluator", "Brôkhyr Iron-master", "Einhyr Champion", "Grimnyr", "Kâhl", "Memnyr Strategist"]}],
@@ -774,7 +774,7 @@ const ENHANCEMENTS = [
   ["Eye for Weakness",25,"Persecution Prospect","Each time a model in the bearer's unit makes an attack that targets an assailed unit, add 1 to the Wound roll.",{"c": "f", "k": ["Arkanyst Evaluator", "Brôkhyr Iron-master", "Einhyr Champion", "Grimnyr", "Kâhl", "Memnyr Strategist"]}],
   ["Nomad Strategist",20,"Persecution Prospect","Once per battle, at the end of your opponent's Fight phase, if the bearer is on the battlefield, it can use this Enhancement. If it does, select one Hernkyn unit from your army, and, for every 2YP you just spent, select up to one additional Hernkyn unit from your army. You can remove those units from the battlefield and place them into Strategic Reserves. You cannot select a unit that is within Engagement Range of one or more enemy units (excluding assailed units).",{"c": "f", "k": ["Arkanyst Evaluator", "Brôkhyr Iron-master", "Einhyr Champion", "Grimnyr", "Kâhl", "Memnyr Strategist"]}],
   ["Surgical Saboteur",10,"Persecution Prospect","In your Shooting phase, after this model has shot, select one Monster or Vehicle unit hit by one or more of those attacks; until the start of your next Shooting phase, that model is pinned.",{"c": "f", "k": ["Arkanyst Evaluator", "Brôkhyr Iron-master", "Einhyr Champion", "Grimnyr", "Kâhl", "Memnyr Strategist"]}],
-  ["Writ of Acquisition",10,"Persecution Prospect","In your Shooting phase, after the bearer's unit has shot, you gain 1YP for each assailed unit hit by one or more of those attacks (to a maximum of 3YP).",{"c": "f", "k": ["Arkanyst Evaluator", "Brôkhyr Iron-master", "Einhyr Champion", "Grimnyr", "Kâhl", "Memnyr Strategist"]}]
+  ["Writ of Acquisition",20,"Persecution Prospect","In your Shooting phase, after the bearer's unit has shot, you gain 1YP for each assailed unit hit by one or more of those attacks (to a maximum of 3YP).",{"c": "f", "k": ["Arkanyst Evaluator", "Brôkhyr Iron-master", "Einhyr Champion", "Grimnyr", "Kâhl", "Memnyr Strategist"]}]
 ];
 
 /* STRATS : [nom, détachement, famille, PC, quand, cible, effet,

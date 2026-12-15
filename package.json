@@ -37,6 +37,8 @@
     "recable": "python3 outils/recable.py --toutes",
     "pv": "python3 outils/pv.py",
     "options": "python3 outils/options.py",
+    "points": "python3 outils/mfmdiff.py",
+    "fiches": "python3 outils/fiches.py",
     "options-test": "node outils/test-options.mjs",
     "livrees": "node outils/test-livrees.mjs",
     "socles": "python3 outils/socles.py build/base-size.pdf build/base-size-2.pdf",

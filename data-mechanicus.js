@@ -43,17 +43,17 @@ const UNITS = [
   ["Archaeopter Fusilave",0,9,3,0,10,[1],{"1": 160},0,"",0,"",0,"7+"],
   ["Archaeopter Stratoraptor",0,9,3,0,10,[1],{"1": 185},0,"",0,"",0,"7+"],
   ["Archaeopter Transvector",14,9,3,0,10,[1],{"1": 145},0,"",0,"",0,"7+"],
-  ["Belisarius Cawl",8,8,2,4,10,[1],{"1": 220},0,"",0,"",3,"6+"],
-  ["Corpuscarii Electro-Priests",6,3,7,5,1,[5, 10],{"5": 60, "10": 120},0,"",0,"",1,"7+"],
+  ["Belisarius Cawl",8,8,2,4,10,[1],{"1": 245},0,"",0,"",3,"6+"],
+  ["Corpuscarii Electro-Priests",6,3,7,5,1,[5, 10],{"5": 50, "10": 100},0,"",0,"",1,"7+"],
   ["Cybernetica Datasmith",6,4,2,5,3,[1],{"1": 20},0,"Appui",0,"",1,"7+"],
-  ["Fulgurite Electro-Priests",6,3,7,5,1,[5, 10],{"5": 65, "10": 130},0,"",0,"",1,"7+"],
-  ["Hastarii Exterminators",5,4,3,5,2,[5],[[1, {"5": 100}], [3, {"5": 115}]],0,"",0,"",1,"7+"],
+  ["Fulgurite Electro-Priests",6,3,7,5,1,[5, 10],{"5": 55, "10": 110},0,"",0,"",1,"7+"],
+  ["Hastarii Exterminators",5,4,3,5,2,[5],[[1, {"5": 90}], [3, {"5": 105}]],0,"",0,"",1,"7+"],
   ["Hastarii Fusiliers",5,4,3,5,2,[5],[[1, {"5": 105}], [3, {"5": 120}]],0,"",0,"",1,"7+"],
-  ["Ironstrider Ballistarii",10,7,3,5,7,[1, 2, 3],[[1, {"1": 80, "2": 160, "3": 250}], [3, {"1": 95, "2": 175, "3": 265}]],0,"",0,"",2,"7+"],
-  ["Kastelan Robots",6,9,2,5,7,[2, 4],[[1, {"2": 150, "4": 300}], [3, {"2": 180, "4": 330}]],0,"",0,"",2,"7+"],
-  ["Kataphron Breachers",5,7,3,6,3,[3, 6],{"3": 140, "6": 290},0,"",0,"",1,"7+"],
+  ["Ironstrider Ballistarii",10,7,3,5,7,[1, 2, 3],[[1, {"1": 85, "2": 170, "3": 265}], [3, {"1": 100, "2": 185, "3": 280}]],0,"",0,"",2,"7+"],
+  ["Kastelan Robots",6,9,2,5,7,[2, 4],[[1, {"2": 150, "4": 320}], [3, {"2": 180, "4": 350}]],0,"",0,"",2,"7+"],
+  ["Kataphron Breachers",5,7,3,6,3,[3, 6],{"3": 130, "6": 260},0,"",0,"",1,"7+"],
   ["Kataphron Destroyers",5,6,3,6,3,[3, 6],{"3": 100, "6": 200},0,"",0,"",1,"7+"],
-  ["Onager Dunecrawler",8,10,2,4,11,[1],{"1": 150},0,"",0,"",3,"7+"],
+  ["Onager Dunecrawler",8,10,2,4,11,[1],{"1": 160},0,"",0,"",3,"7+"],
   ["Pteraxii Skystalkers",12,4,4,5,2,[5, 10],[[1, {"5": 75, "10": 150}], [3, {"5": 85, "10": 160}]],0,"",0,"",1,"7+"],
   ["Pteraxii Sterylizors",12,4,4,5,2,[5, 10],[[1, {"5": 75, "10": 150}], [3, {"5": 85, "10": 160}]],0,"",0,"",1,"7+"],
   ["Secutarii Hoplites",6,3,5,4,1,[5, 10],{"5": 65, "10": 130},0,"",1,"",1,"7+"],
@@ -63,20 +63,20 @@ const UNITS = [
   ["Servitor Battleclade",6,4,4,6,1,[9],[[1, {"9": 75}], [3, {"9": 85}]],0,"",0,"",1,"8+"],
   ["Sicarian Infiltrators",8,4,4,5,2,[5, 10],[[1, {"5": 75, "10": 155}], [3, {"5": 85, "10": 165}]],0,"",0,"",1,"7+"],
   ["Sicarian Ruststalkers",8,4,4,5,2,[5, 10],[[1, {"5": 75, "10": 160}], [3, {"5": 85, "10": 170}]],0,"",0,"",1,"7+"],
-  ["Skitarii Marshal",6,3,4,5,3,[1],{"1": 35},0,"Appui",0,"",1,"6+"],
+  ["Skitarii Marshal",6,3,4,5,3,[1],{"1": 30},0,"Appui",0,"",1,"6+"],
   ["Skitarii Rangers",6,3,4,5,1,[10],{"10": 85},0,"",0,"",2,"7+"],
-  ["Skitarii Vanguard",6,3,4,5,1,[10],{"10": 85},0,"",0,"",2,"7+"],
-  ["Skorpius Disintegrator",10,10,2,0,12,[1],{"1": 160},0,"",0,"",3,"7+"],
+  ["Skitarii Vanguard",6,3,4,5,1,[10],{"10": 80},0,"",0,"",2,"7+"],
+  ["Skorpius Disintegrator",10,10,2,0,12,[1],{"1": 170},0,"",0,"",3,"7+"],
   ["Skorpius Dunerider",12,9,3,0,11,[1],[[1, {"1": 75}], [4, {"1": 85}]],0,"",0,"",2,"7+"],
-  ["Sydonian Dragoons with radium jezzails",10,7,3,5,7,[1, 2, 3],{"1": 55, "2": 95, "3": 140},0,"",0,"",2,"7+"],
+  ["Sydonian Dragoons with radium jezzails",10,7,3,5,7,[1, 2, 3],{"1": 50, "2": 90, "3": 130},0,"",0,"",2,"7+"],
   ["Sydonian Dragoons with taser lances",10,7,3,5,7,[1, 2, 3],{"1": 60, "2": 120, "3": 170},0,"",0,"",2,"7+"],
   ["Sydonian Skatros",8,4,4,5,4,[1],{"1": 45},0,"",0,"",1,"7+"],
   ["Tech-Priest Dominus",6,4,2,5,4,[1],{"1": 60},0,"Meneur",0,"",1,"7+"],
-  ["Tech-Priest Enginseer",6,4,3,5,3,[1],{"1": 55},0,"Meneur",0,"",1,"7+"],
+  ["Tech-Priest Enginseer",6,4,3,5,3,[1],{"1": 65},0,"Meneur",0,"",1,"7+"],
   ["Tech-Priest Manipulus",6,4,2,5,4,[1],{"1": 60},0,"Meneur",0,"",1,"7+"],
   ["Technoarcheologist",6,4,3,5,3,[1],{"1": 45},0,"Appui",0,"",1,"7+"],
   ["Terrax-Pattern Termite",8,10,3,0,14,[1],{"1": 200},0,"",1,"",2,"6+"],
-  ["Thulia Ghuld",8,8,2,4,10,[1],{"1": 180},0,"",0,"",3,"6+"]
+  ["Thulia Ghuld",8,8,2,4,10,[1],{"1": 205},0,"",0,"",3,"6+"]
 ];
 
 /* WEAPONS : [unité, arme, "T"|"C", A, CT/CC, F, PA, D, drapeaux, portée] */
@@ -960,7 +960,7 @@ const ENHANCEMENTS = [
   ["Arch-negator",5,"Cohort Cybernetica","Ranged weapons equipped by the bearer have the [ANTI-VEHICLE 4+] ability.",{"c": "f", "k": ["Cybernetica Datasmith", "Tech-Priest Dominus", "Tech-Priest Enginseer", "Tech-Priest Manipulus", "Technoarcheologist"]}],
   ["Emotionless Clarity",10,"Cohort Cybernetica","Once per turn, when a friendly LEGIO CYBERNETICA or ADEPTUS MECHANICUS VEHICLE model with the Deadly Demise ability that is within 12\" of the bearer is destroyed, the bearer can use this Enhancement. If it does, do not roll to determine whether any mortal wounds are inflicted as a result of that model’s Deadly Demise ability. Instead, mortal wounds are automatically inflicted.",{"c": "f", "k": ["Cybernetica Datasmith", "Tech-Priest Dominus", "Tech-Priest Enginseer", "Tech-Priest Manipulus", "Technoarcheologist"]}],
   ["Lord of Machines",15,"Cohort Cybernetica","Once per turn, at the start of your opponent’s Shooting phase, select one enemy Vehicle unit within 12\" of and visible to the bearer. That unit must take a Leadership test: if that test is passed, until the end of the phase, each time a model in that unit makes an attack, subtract 1 from the Hit roll; if that test is failed, that unit is not eligible to shoot this phase.",{"c": "f", "k": ["Cybernetica Datasmith", "Tech-Priest Dominus", "Tech-Priest Enginseer", "Tech-Priest Manipulus", "Technoarcheologist"]}],
-  ["Necromechanic",20,"Cohort Cybernetica","Once per battle round, when a saving throw made for a friendly Legio Cybernetica or Adeptus Mechanicus Vehicle model within 12\" of the bearer is failed, the bearer can use this Enhancement. If they do, change the Damage characteristic of that attack to 0.",{"c": "f", "k": ["Cybernetica Datasmith", "Tech-Priest Dominus", "Tech-Priest Enginseer", "Tech-Priest Manipulus", "Technoarcheologist"]}],
+  ["Necromechanic",40,"Cohort Cybernetica","Once per battle round, when a saving throw made for a friendly Legio Cybernetica or Adeptus Mechanicus Vehicle model within 12\" of the bearer is failed, the bearer can use this Enhancement. If they do, change the Damage characteristic of that attack to 0.",{"c": "f", "k": ["Cybernetica Datasmith", "Tech-Priest Dominus", "Tech-Priest Enginseer", "Tech-Priest Manipulus", "Technoarcheologist"]}],
   ["Data-blessed Autosermon",15,"Data-Psalm Conclave","Once per battle, at the start of your Command phase, you can select the Benediction of the Omnissiah you did not select at the start of the first battle round. Until the start of your next Command phase, that Benediction of the Omnissiah is active for the bearer’s unit in addition to the one that is currently active for your army.",{"c": "f", "k": ["Cybernetica Datasmith", "Tech-Priest Dominus", "Tech-Priest Enginseer", "Tech-Priest Manipulus", "Technoarcheologist"]}],
   ["Mantle of the Gnosticarch",10,"Data-Psalm Conclave","Each time an attack is allocated to the bearer, change the Damage characteristic of that attack to 1.",{"c": "f", "k": ["Cybernetica Datasmith", "Tech-Priest Dominus", "Tech-Priest Enginseer", "Tech-Priest Manipulus", "Technoarcheologist"]}],
   ["Mechanicus Locum",5,"Data-Psalm Conclave","The bearer has a Leadership characteristic of 6+ and, once per battle, at the start of any phase, you can select one friendly CULT MECHANICUS unit that is Battle-shocked and within 12\" of the bearer. That unit is no longer Battle-shocked.",{"c": "f", "k": ["Cybernetica Datasmith", "Tech-Priest Dominus", "Tech-Priest Enginseer", "Tech-Priest Manipulus", "Technoarcheologist"]}],
@@ -2193,7 +2193,7 @@ const ROLES_UNITE = {};
 
 /* Options payantes du Munitorum (« Wargear options ») : voir outils/options.py */
 const OPTIONS_PTS = {
- "Ironstrider Ballistarii" : [["Twin Cognis Lascannon", 10, [[0, 1, 1]], []]],
+ "Ironstrider Ballistarii" : [["Twin Cognis Lascannon", 5, [[0, 1, 1]], []]],
  "Skorpius Disintegrator" : [["Ferrumite cannon", 10, [[0, 1, 1]], []]]
 };
 
