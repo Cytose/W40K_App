@@ -42,13 +42,13 @@
 const UNITS = [
   ["Beasts of Nurgle",6,9,6,5,7,[1, 2],{"1": 70, "2": 140},0,"",0,"",3,"7+"],
   ["Biologus Putrifier",5,6,3,0,4,[1],{"1": 60},0,"Meneur",0,"",1,"6+"],
-  ["Blightlord Terminators",5,7,2,4,3,[3, 5, 10],[[1, {"3": 115, "5": 185, "10": 370}], [3, {"3": 145, "5": 215, "10": 400}]],0,"",0,"",1,"6+"],
+  ["Blightlord Terminators",5,7,2,4,3,[3, 5, 10],[[1, {"3": 115, "5": 185, "10": 390}], [3, {"3": 145, "5": 215, "10": 420}]],0,"",0,"",1,"6+"],
   ["Chaos Land Raider",10,12,2,0,16,[1],[[1, {"1": 220}], [3, {"1": 240}]],0,"",0,"",5,"6+"],
   ["Chaos Predator Annihilator",10,10,3,0,11,[1],[[1, {"1": 130}], [3, {"1": 140}]],0,"",0,"",3,"6+"],
   ["Chaos Predator Destructor",10,10,3,0,11,[1],[[1, {"1": 140}], [3, {"1": 150}]],0,"",0,"",3,"6+"],
-  ["Chaos Rhino",12,9,3,0,10,[1],[[1, {"1": 75}], [4, {"1": 85}]],0,"",0,"",2,"6+"],
+  ["Chaos Rhino",12,9,3,0,10,[1],[[1, {"1": 85}], [4, {"1": 95}]],0,"",0,"",2,"6+"],
   ["Chaos Spawn",8,7,4,0,4,[2],{"2": 80},0,"",0,"",1,"7+"],
-  ["Daemon Prince of Nurgle",8,12,2,4,10,[1],{"1": 185},0,"",0,"",3,"6+"],
+  ["Daemon Prince of Nurgle",8,12,2,4,10,[1],{"1": 170},0,"",0,"",3,"6+"],
   ["Daemon Prince of Nurgle with wings",12,11,2,4,10,[1],{"1": 160},0,"",0,"",3,"6+"],
   ["Death Guard Chaos Lord",5,5,3,4,5,[1],{"1": 65},0,"Meneur",1,"",1,"6+"],
   ["Death Guard Chaos Lord in Terminator Armour",4,6,2,4,6,[1],{"1": 85},0,"Meneur",1,"",1,"6+"],
@@ -60,26 +60,27 @@ const UNITS = [
   ["Foetid Bloat-drone",10,9,3,5,10,[1],[[1, {"1": 100}], [3, {"1": 110}]],0,"",0,"",3,"6+"],
   ["Foetid Bloat-drone with heavy blight launcher",10,9,3,5,10,[1],[[1, {"1": 125}], [3, {"1": 135}]],0,"",0,"",3,"6+"],
   ["Foul Blightspawn",5,6,3,0,4,[1],{"1": 60},0,"Meneur",0,"",1,"6+"],
-  ["Great Unclean One",7,12,5,4,20,[1],[[1, {"1": 265}], [3, {"1": 280}]],0,"",0,"",5,"6+"],
+  ["Great Unclean One",7,12,5,4,20,[1],[[1, {"1": 255}], [3, {"1": 270}]],0,"",0,"",5,"6+"],
   ["Helbrute",7,9,2,0,8,[1],{"1": 105},0,"",0,"",3,"6+"],
   ["Icon Bearer",5,6,3,0,4,[1],{"1": 45},0,"Meneur",0,"",1,"5+"],
   ["Lord of Contagion",5,7,2,4,6,[1],{"1": 110},0,"Meneur",0,"",1,"6+"],
   ["Lord of Poxes",5,6,3,4,5,[1],{"1": 65},0,"Meneur",0,"",1,"6+"],
   ["Lord of Virulence",5,7,2,4,6,[1],{"1": 90},0,"Meneur",0,"",1,"6+"],
-  ["Malignant Plaguecaster",5,6,3,0,4,[1],{"1": 60},0,"Meneur",0,"",1,"6+"],
+  ["Malignant Plaguecaster",5,6,3,0,4,[1],[[1, {"1": 75}], [3, {"1": 85}]],0,"Meneur",0,"",1,"6+"],
   ["Miasmic Malignifier",0,10,3,0,12,[1],{"1": 105},0,"",0,"",0,"6+"],
-  ["Mortarion",10,12,2,4,16,[1],{"1": 375},0,"",0,"",6,"5+"],
+  ["Mortarion",10,12,2,4,16,[1],{"1": 390},0,"",0,"",6,"5+"],
+  ["Myphitic Blight-hauler",10,9,3,5,10,[1, 2],[[1, {"1": 105, "2": 190}], [3, {"1": 115, "2": 200}]],0,"",0,"",3,"6+"],
   ["Noxious Blightbringer",5,6,3,0,4,[1],{"1": 50},0,"Meneur",0,"",1,"6+"],
-  ["Nurglings",5,3,7,5,4,[3, 6],{"3": 45, "6": 90},0,"",0,"",0,"8+"],
-  ["Plague Drones",10,8,6,5,5,[3, 6],{"3": 110, "6": 220},0,"",0,"",2,"7+"],
-  ["Plague Marines",5,6,3,0,2,[5, 7, 10],{"5": 90, "7": 125, "10": 175},0,"",0,"",2,"6+"],
+  ["Nurglings",5,3,7,5,4,[3, 6],{"3": 40, "6": 90},0,"",0,"",0,"8+"],
+  ["Plague Drones",10,8,6,5,5,[3, 6],{"3": 100, "6": 200},0,"",0,"",2,"7+"],
+  ["Plague Marines",5,6,3,0,2,[5, 7, 10],{"5": 100, "7": 125, "10": 190},0,"",0,"",2,"6+"],
   ["Plague Surgeon",5,6,3,0,4,[1],{"1": 50},0,"Meneur",0,"",1,"6+"],
-  ["Plaguebearers",5,5,7,5,2,[10],{"10": 115},0,"",0,"",2,"7+"],
+  ["Plaguebearers",5,5,7,5,2,[10],{"10": 105},0,"",0,"",2,"7+"],
   ["Plagueburst Crawler",10,10,2,5,12,[1],[[1, {"1": 170}], [3, {"1": 200}]],0,"",0,"",3,"6+"],
-  ["Poxwalkers",5,4,7,0,1,[10, 20],{"10": 65, "20": 130},0,"",0,"",1,"8+"],
-  ["Rotigus",7,12,5,4,22,[1],{"1": 280},0,"",0,"",5,"6+"],
+  ["Poxwalkers",5,4,7,0,1,[10, 20],{"10": 65, "20": 140},0,"",0,"",1,"8+"],
+  ["Rotigus",7,12,5,4,22,[1],{"1": 270},0,"",0,"",5,"6+"],
   ["Tallyman",5,6,3,0,4,[1],{"1": 60},0,"Meneur",0,"",1,"6+"],
-  ["Typhus",5,7,2,4,6,[1],{"1": 90},0,"Meneur",0,"",1,"6+"]
+  ["Typhus",5,7,2,4,6,[1],{"1": 105},0,"Meneur",0,"",1,"6+"]
 ];
 
 /* WEAPONS : [unité, arme, "T"|"C", A, CT/CC, F, PA, D, drapeaux, portée] */
@@ -217,6 +218,11 @@ const WEAPONS = [
   ["Mortarion","Rotwind","T","D6+3",2,7,2,"1","blast dev lethal psychic","24\""],
   ["Mortarion","➤ Silence - strike","C","5",2,14,3,"D6+1","dev lethal","càc"],
   ["Mortarion","➤ Silence - sweep","C","15",2,8,2,"2","lethal sust:1","càc"],
+  ["Myphitic Blight-hauler","Bile spurt","T","3",3,5,0,"1","lethal","12\""],
+  ["Myphitic Blight-hauler","➤ Missile launcher - Frag","T","D6",3,4,0,"1","blast","48\""],
+  ["Myphitic Blight-hauler","➤ Missile launcher - Krak","T","1",3,9,2,"D6","","48\""],
+  ["Myphitic Blight-hauler","Multi-melta","T","2",3,9,4,"D6","melta:2 lethal","18\""],
+  ["Myphitic Blight-hauler","Gnashing maw","C","4",3,6,1,"1","lethal","càc"],
   ["Noxious Blightbringer","➤ Plasma pistol - standard","T","1",3,7,2,"1","pistol","12\""],
   ["Noxious Blightbringer","➤ Plasma pistol - supercharge","T","1",3,8,3,"2","hazardous pistol","12\""],
   ["Noxious Blightbringer","Cursed plague bell","C","5",3,4,0,"2","anti:2 lethal","càc"],
@@ -289,6 +295,7 @@ const CAT = [
   ["Malignant Plaguecaster","Personnage"],
   ["Miasmic Malignifier","Fortification"],
   ["Mortarion","Epic Hero"],
+  ["Myphitic Blight-hauler","Véhicule"],
   ["Noxious Blightbringer","Personnage"],
   ["Nurglings","Bête"],
   ["Plague Drones","Monté"],
@@ -985,6 +992,12 @@ const APTITUDES = {
    "Nurgle's Gift (Aura)",
    "If your Army Faction is DEATH GUARD, while an enemy unit is within Contagion Range of one or more Death Guard units from your army, it is Afflicted.\n\nCONTAGION RANGE\n1st Battle Round: Contagion Range = 3\"\n2nd Battle Round: Contagion Range = 6\"\n3rd Battle Round Onwards: Contagion Range = 9\"\n\nContagion Range cannot be greater than 12\" after modifiers.\n\nAFFLICTED\n\nDuring the Declare Battle Formations step, select one of the Plagues below. Until the end of the battle, while an enemy unit is Afflicted, subtract 1 from the Toughness characteristic of models in that unit, and that unit has the effect of your chosen Plague.\n\nSkullsquirm Blight\n- Each time a model in this unit makes a ranged attack, enemy units have the benefit of cover against that attack.\n- Each time a model in this unit makes a melee attack, subtract 1 from the Hit roll.\n\nRattlejoint Ague\nWorsen the Save characteristic of models in this unit by 1.\n\nScabrous Soulrot\nWorsen the Move, Leadership and Objective Control characteristics of models in this unit by 1 (this rule can only worsen a model's Objective Control characteristic to a minimum of 1)."
   ]
+ ],
+ "Myphitic Blight-hauler": [
+  [
+   "Tank Hunters",
+   "In your Shooting phase, each time a model in this unit makes an attack that targets a MONSTER or VEHICLE unit, add 1 to the Hit roll and add 1 to the Wound roll."
+  ]
  ]
 };
 
@@ -1004,7 +1017,7 @@ const DETACHMENTS = [
 
 /* ENHANCEMENTS : [nom, coût, détachement, texte, cible] */
 const ENHANCEMENTS = [
-  ["Cornucophagus",35,"Champions of Contagion","In the Declare Battle Formations step, select one Plague. Until the end of the battle, while an enemy is within Contagion Range of the bearer, that enemy unit has the effect of that Plague in addition to any other.",{"c": "f", "k": ["Lord of Poxes"]}],
+  ["Cornucophagus",20,"Champions of Contagion","In the Declare Battle Formations step, select one Plague. Until the end of the battle, while an enemy is within Contagion Range of the bearer, that enemy unit has the effect of that Plague in addition to any other.",{"c": "f", "k": ["Lord of Poxes"]}],
   ["Final Ingredient",20,"Champions of Contagion","Once per battle, after the bearer's unit has fought, if one or more Character models were destroyed by those attacks, select one Plague. Until the end of the battle, if an enemy unit is Afflicted, that unit has the effect of the selected Plague in addition to any other.",{"c": "f", "k": ["Biologus Putrifier"]}],
   ["Needle of Nurgle",25,"Champions of Contagion","Each time the bearer uses its Tainted Narthecium ability, you can return up to D3 destroyed models to the bearer's unit (instead of 1).",{"c": "f", "k": ["Plague Surgeon"]}],
   ["Visions of Virulence",15,"Champions of Contagion","While an enemy unit is enfeebled by the bearer's Pestilent Fallout ability, that unit is also Afflicted.",{"c": "f", "k": ["Malignant Plaguecaster"]}],
@@ -1020,8 +1033,8 @@ const ENHANCEMENTS = [
   ["Eye of Affliction",20,"Mortarion’s Hammer","Ranged weapons equipped by model's in the bearer's unit have the [Ignores Cover] ability while targeting an Afflicted enemy unit.",{"c": "f", "k": ["Biologus Putrifier", "Chaos Lord On Palanquin Of Nurgle", "Daemon Prince of Nurgle", "Daemon Prince of Nurgle with wings", "Foul Blightspawn", "Icon Bearer", "Lord of Contagion", "Lord of Poxes", "Lord of Virulence", "Malignant Plaguecaster", "Noxious Blightbringer", "Plague Surgeon", "Sorcerer On Palanquin Of Nurgle", "Tallyman"]}],
   ["Shriekworm Familiar",15,"Mortarion’s Hammer","Once per battle round, you can target the bearer's unit with the Fire Overwatch Stratagem for 0CP.",{"c": "f", "k": ["Biologus Putrifier", "Chaos Lord On Palanquin Of Nurgle", "Daemon Prince of Nurgle", "Daemon Prince of Nurgle with wings", "Foul Blightspawn", "Icon Bearer", "Lord of Contagion", "Lord of Poxes", "Lord of Virulence", "Malignant Plaguecaster", "Noxious Blightbringer", "Plague Surgeon", "Sorcerer On Palanquin Of Nurgle", "Tallyman"]}],
   ["Tendrilous Emissions",30,"Mortarion’s Hammer","While the bearer is within 3\" of one or more friendly Death Guard Vehicle units, the bearer has the Lone Operative ability, and each time one of those Vehicle units makes a ranged attack that targets an enemy unit visible to the bearer, re-roll a Wound roll of 1.",{"c": "f", "k": ["Lord of Virulence"]}],
-  ["Host of the Hybridised Pox",40,"Paragons of Putrescence","(Once per battle, per army) In your Command phase, you can use this ability. If you do, select one of the Plagues listed in Nurgle’s Gift (see Codex: Death Guard). Enemy units within Contagion Range of this unit also have the effect of that Plague in addition to your army’s chosen Plague until the end of the battle.",{"c": "f", "k": ["Biologus Putrifier", "Chaos Lord On Palanquin Of Nurgle", "Death Guard Chaos Lord", "Death Guard Chaos Lord in Terminator Armour", "Death Guard Sorcerer in Terminator Armour", "Foul Blightspawn", "Icon Bearer", "Lord of Contagion", "Lord of Poxes", "Lord of Virulence", "Malignant Plaguecaster", "Noxious Blightbringer", "Plague Surgeon", "Sorcerer On Palanquin Of Nurgle", "Tallyman"]}],
-  ["Rejuvenating Swarm",20,"Paragons of Putrescence","Attacks that target this unit with a S greater than this unit’s T have -1 to wound rolls.",{"c": "f", "k": ["Biologus Putrifier", "Chaos Lord On Palanquin Of Nurgle", "Death Guard Chaos Lord", "Foul Blightspawn", "Icon Bearer", "Lord of Poxes", "Malignant Plaguecaster", "Noxious Blightbringer", "Plague Surgeon", "Sorcerer On Palanquin Of Nurgle", "Tallyman"]}],
+  ["Host of the Hybridised Pox",25,"Paragons of Putrescence","(Once per battle, per army) In your Command phase, you can use this ability. If you do, select one of the Plagues listed in Nurgle’s Gift (see Codex: Death Guard). Enemy units within Contagion Range of this unit also have the effect of that Plague in addition to your army’s chosen Plague until the end of the battle.",{"c": "f", "k": ["Biologus Putrifier", "Chaos Lord On Palanquin Of Nurgle", "Death Guard Chaos Lord", "Death Guard Chaos Lord in Terminator Armour", "Death Guard Sorcerer in Terminator Armour", "Foul Blightspawn", "Icon Bearer", "Lord of Contagion", "Lord of Poxes", "Lord of Virulence", "Malignant Plaguecaster", "Noxious Blightbringer", "Plague Surgeon", "Sorcerer On Palanquin Of Nurgle", "Tallyman"]}],
+  ["Rejuvenating Swarm",30,"Paragons of Putrescence","Attacks that target this unit with a S greater than this unit’s T have -1 to wound rolls.",{"c": "f", "k": ["Biologus Putrifier", "Chaos Lord On Palanquin Of Nurgle", "Death Guard Chaos Lord", "Foul Blightspawn", "Icon Bearer", "Lord of Poxes", "Malignant Plaguecaster", "Noxious Blightbringer", "Plague Surgeon", "Sorcerer On Palanquin Of Nurgle", "Tallyman"]}],
   ["Lord of the Walking Pox",15,"Shamblerot Vectorium","If the bearer is leading a Poxwalkers unit, and is in Strategic Reserves, for the purposes of setting up that unit on the battlefield, treat the current battle round as the third battle round.",{"c": "f", "k": ["Biologus Putrifier", "Chaos Lord On Palanquin Of Nurgle", "Daemon Prince of Nurgle", "Daemon Prince of Nurgle with wings", "Foul Blightspawn", "Icon Bearer", "Lord of Contagion", "Lord of Poxes", "Lord of Virulence", "Malignant Plaguecaster", "Noxious Blightbringer", "Plague Surgeon", "Sorcerer On Palanquin Of Nurgle", "Tallyman"]}],
   ["Sorrowsyphon",10,"Shamblerot Vectorium","While the bearer is leading a Poxwalkers unit, add 1 to the Damage characteristic of the bearer's Plague Wind weapon. Each time the bearer makes one or more attacks with a Plague Wind weapon, after the bearer's unit has resolved its attacks, D3 Bodyguard models from the bearer's unit are destroyed.",{"c": "f", "k": ["Malignant Plaguecaster"]}],
   ["Talisman of Burgeoning",25,"Shamblerot Vectorium","While the bearer is leading a Poxwalkers unit, add 1 to the Toughness characteristic of Poxwalkers models in that unit.",{"c": "f", "k": ["Biologus Putrifier", "Chaos Lord On Palanquin Of Nurgle", "Daemon Prince of Nurgle", "Daemon Prince of Nurgle with wings", "Foul Blightspawn", "Icon Bearer", "Lord of Contagion", "Lord of Poxes", "Lord of Virulence", "Malignant Plaguecaster", "Noxious Blightbringer", "Plague Surgeon", "Sorcerer On Palanquin Of Nurgle", "Tallyman"]}],
@@ -1109,6 +1122,7 @@ const KW = {
   "Foetid Bloat-drone",
   "Foetid Bloat-drone with heavy blight launcher",
   "Helbrute",
+  "Myphitic Blight-hauler",
   "Plagueburst Crawler"
  ],
  "monster": [
@@ -1219,7 +1233,8 @@ const SOCLES = {
  "Beasts of Nurgle": "60",
  "Nurglings": "40",
  "Foetid Bloat-drone with heavy blight launcher": "60",
- "Defiler": "160"
+ "Defiler": "160",
+ "Myphitic Blight-hauler": "80"
 };
 
 /* ABIMEES : au-dessous de ce nombre de PV, le profil est dégradé.
@@ -1755,7 +1770,7 @@ const ROLES_UNITE = {};
 
 /* Options payantes du Munitorum (« Wargear options ») : voir outils/options.py */
 const OPTIONS_PTS = {
- "Defiler" : [["Heavy Reaper Autocannon", 15, [[0, 3, 1], [2, 3, 1]], []], ["Hades Lascannon", 15, [[0, 2, 1], [2, 2, 1]], []]]
+ "Defiler" : [["Heavy Reaper Autocannon", 15, [[0, 3, 1], [2, 3, 1]], []], ["Hades Lascannon", 10, [[0, 2, 1], [2, 2, 1]], []]]
 };
 
 enregistreFaction({

@@ -43,14 +43,14 @@ const UNITS = [
   ["Barbed Hierodule",8,12,2,0,18,[1],{"1": 340},0,"",1,"",5,"8+"],
   ["Barbgaunts",6,4,4,0,2,[5, 10],{"5": 50, "10": 100},0,"",0,"",1,"8+"],
   ["Biovores",5,6,3,0,5,[1, 2, 3],{"1": 60, "2": 100, "3": 140},0,"",0,"",1,"8+"],
-  ["Broodlord",8,5,4,4,6,[1],{"1": 80},0,"Meneur",0,"",1,"7+"],
+  ["Broodlord",8,5,4,4,6,[1],{"1": 85},0,"Meneur",0,"",1,"7+"],
   ["Carnifexes",8,9,2,0,8,[1, 2],{"1": 90, "2": 180},0,"",0,"",3,"8+"],
   ["Deathleaper",8,6,3,4,7,[1],{"1": 80},0,"",0,"",1,"7+"],
   ["Dimachaeron",12,10,3,5,16,[1],{"1": 200},0,"",1,"",5,"7+"],
-  ["Exocrine",8,10,3,0,14,[1],[[1, {"1": 135}], [3, {"1": 145}]],0,"",0,"",4,"8+"],
+  ["Exocrine",8,10,3,0,14,[1],[[1, {"1": 145}], [3, {"1": 155}]],0,"",0,"",4,"8+"],
   ["Gargoyles",12,3,6,0,1,[10, 20],{"10": 75, "20": 150},0,"",0,"",2,"8+"],
-  ["Genestealers",8,4,5,5,2,[5, 10],[[1, {"5": 75, "10": 140}], [3, {"5": 85, "10": 150}]],0,"",0,"",1,"7+"],
-  ["Harpy",0,9,3,0,12,[1],{"1": 185},0,"",0,"",0,"8+"],
+  ["Genestealers",8,4,5,5,2,[5, 10],[[1, {"5": 80, "10": 150}], [3, {"5": 90, "10": 160}]],0,"",0,"",1,"7+"],
+  ["Harpy",0,9,3,0,12,[1],{"1": 175},0,"",0,"",0,"8+"],
   ["Harridan",14,10,3,0,30,[1],[[1, {"1": 610}], [2, {"1": 660}]],0,"",0,"",0,"8+"],
   ["Haruspex",8,11,3,0,14,[1],[[1, {"1": 125}], [3, {"1": 135}]],0,"",0,"",4,"8+"],
   ["Hierophant",12,14,2,5,30,[1],[[1, {"1": 810}], [2, {"1": 910}]],0,"",0,"",12,"8+"],
@@ -67,9 +67,9 @@ const UNITS = [
   ["Neurogaunts",6,3,6,0,1,[11, 22],{"11": 45, "22": 90},0,"",0,"",1,"8+"],
   ["Neurolictor",8,5,4,4,7,[1],[[1, {"1": 80}], [3, {"1": 90}]],0,"",0,"",1,"7+"],
   ["Neurotyrant",6,8,4,4,9,[1],{"1": 120},0,"Meneur",0,"",3,"7+"],
-  ["Norn Assimilator",10,11,2,0,16,[1],[[1, {"1": 250}], [2, {"1": 270}]],0,"",0,"",5,"7+"],
-  ["Norn Emissary",10,11,2,4,16,[1],[[1, {"1": 250}], [2, {"1": 270}]],0,"",0,"",5,"7+"],
-  ["Old One Eye",8,9,2,0,9,[1],{"1": 130},0,"Meneur",0,"",3,"8+"],
+  ["Norn Assimilator",10,11,2,0,16,[1],[[1, {"1": 250}], [2, {"1": 290}]],0,"",0,"",5,"7+"],
+  ["Norn Emissary",10,11,2,4,16,[1],[[1, {"1": 250}], [2, {"1": 280}]],0,"",0,"",5,"7+"],
+  ["Old One Eye",8,9,2,0,9,[1],{"1": 140},0,"Meneur",0,"",3,"8+"],
   ["Parasite of Mortrex",12,5,4,0,5,[1],{"1": 65},0,"",0,"",1,"8+"],
   ["Psychophage",12,9,3,0,10,[1],{"1": 110},0,"",0,"",3,"8+"],
   ["Pyrovores",5,6,3,0,5,[1, 2, 3],[[1, {"1": 40, "2": 70, "3": 100}], [3, {"1": 50, "2": 80, "3": 110}]],0,"",0,"",1,"8+"],
@@ -92,7 +92,7 @@ const UNITS = [
   ["Tyrannocyte",8,9,3,0,10,[1],[[1, {"1": 80}], [4, {"1": 90}]],0,"",0,"",2,"8+"],
   ["Tyrannofex",9,12,2,0,16,[1],[[1, {"1": 170}], [3, {"1": 180}]],0,"",0,"",5,"8+"],
   ["Tyrant Guard",6,8,3,0,4,[3, 6],{"3": 80, "6": 170},0,"",0,"",1,"8+"],
-  ["Venomthropes",6,5,4,0,3,[3, 6],{"3": 55, "6": 110},0,"",0,"",1,"8+"],
+  ["Venomthropes",6,5,4,0,3,[3, 6],{"3": 85, "6": 140},0,"",0,"",1,"8+"],
   ["Von Ryan's Leapers",10,5,4,6,3,[3, 6],{"3": 55, "6": 105},0,"",0,"",1,"8+"],
   ["Winged Hive Tyrant",12,9,2,4,10,[1],{"1": 185},0,"",0,"",3,"7+"],
   ["Winged Tyranid Prime",12,5,4,0,6,[1],{"1": 65},0,"Meneur",0,"",1,"7+"],
@@ -1283,7 +1283,7 @@ const DETACHMENTS = [
   ["Subterranean Assault",3,"","Surprise Assault","Each time a Tyranids model from your army makes an attack, re-roll a Hit roll of 1. Each time a Burrower unit from your army is set up on the battlefield from Reserves, place a circular 40mm Tunnel Marker anywhere on the battlefield within 1\" of that unit and more than 3\" horizontally away from all enemy units. In the Reinforcements step of your Movement phase, when you set up a unit on the battlefield from Reserves, you can set that unit up wholly within 9\" of one of your Tunnel Markers and more than 6\" horizontally away from any enemy units. If an enemy model (excluding AIRCRAFT) ends any kind of move within 3\" of one of your Tunnel Markers, that Tunnel Marker is removed from the battlefield. KEYWORDS Mawloc and Trygon units from your army have the BURROWER keyword. In the Muster Armies step, you can select up to 2 TRYGON models from your army. The selected units gain the CHARACTER keyword. Designer’s Note: This means that the selected models can be given Enhancements and one of them can be selected as your WARLORD.","",0,"","Disruption"],
   ["Synaptic Nexus",2,"","Synaptic Imperatives","At the start of the battle round, you can select one of the Synaptic Imperatives shown below. Until the end of the battle round, that Synaptic Imperative is active for your army and while a TYRANIDS unit from your army is within Synapse Range of your army, it will benefit from it. Each Synaptic Imperative can only be selected once per battle. ▪ Synaptic Augmentation: While this unit is within Synapse Range of your army, models in this unit have a 5+ invulnerable save. ▪ Surging Vitality: While this unit is within Synapse Range of your army, add 1 to Advance and Charge rolls made for this unit. ▪ Goaded to Slaughter: While this unit is within Synapse Range of your army, each time a model in this unit makes a melee attack, add 1 to the Hit roll.","",0,"","Disruption"],
   ["Talons of the Norn Queen",1,"","Higher Imperatives","Friendly NORN EMISSARY/NORN ASSIMILATOR units have the following ability: Protean Purpose: (Once per battle, per unit) In your Command phase, you can use this ability. If you do, this unit can make a selection for its Singular Purpose ability (this replaces the previous selection).","",0,"","Take and Hold"],
-  ["Unending Swarm",2,"","Insurmountable Odds","In your opponent’s Shooting phase, when an enemy unit has shot, if a model from a friendly ENDLESS MULTITUDE unit was destroyed as a result of those attacks, that friendly unit can make a surge move of up to D6\".","",0,"","Take and Hold"],
+  ["Unending Swarm",1,"","Insurmountable Odds","In your opponent’s Shooting phase, when an enemy unit has shot, if a model from a friendly ENDLESS MULTITUDE unit was destroyed as a result of those attacks, that friendly unit can make a surge move of up to D6\".","",0,"","Take and Hold"],
   ["Vanguard Onslaught",2,"","Questing Tendrils","TYRANIDS units with this ability are eligible to charge in a turn in which they Fell Back. Vanguard Invader units with this ability are eligible to charge in a turn in which they Advanced.","",0,"","Reconnaissance"],
   ["Warrior Bioform Onslaught",1,"","Leader-beasts","▪ Friendly TYRANID WARRIORS WITH RANGED BIO-WEAPONS/TYRANID WARRIORS WITH MELEE BIO-WEAPONS units have: ▪ TYRANID WARRIORS. ▪ BATTLELINE. ▪ TYRANID WARRIORS/TYRANID PRIME WITH LASH WHIP/WINGED TYRANID PRIME models from your army have 5+ InSv.","",0,"","Take and Hold"]
 ];
@@ -2221,6 +2221,8 @@ const ROLES_UNITE = {};
 
 /* Options payantes du Munitorum (« Wargear options ») : voir outils/options.py */
 const OPTIONS_PTS = {
+ "Carnifexes" : [["Heavy Venom Cannon", 5, [[3, 1, 1]], []]],
+ "Hive Tyrant" : [["Heavy Venom Cannon", 10, [[0, 1, 1], [1, 2, 1]], []]],
  "Tyrannofex" : [["Acid spray", 10, [[0, 2, 1]], []], ["Rupture Cannon", 20, [[0, 1, 1]], []]]
 };
 
